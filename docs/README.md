@@ -27,11 +27,8 @@ This folder is the source registry and local staging area for the Ibex-first har
 
 - Ibex / lowRISC
 - OpenTitan
-- RISC-V specifications
-- AMBA / bus specifications
-- MCU / vendor datasheets
-- EDA programming guides
 - PULP platform AXI documentation
+- OpenHW Group 
 
 ## Notes
 

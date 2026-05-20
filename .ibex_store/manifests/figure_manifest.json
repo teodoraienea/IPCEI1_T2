@@ -1,0 +1,1274 @@
+[
+  {
+    "figure_id": "a2badfed8aaf6bdc",
+    "doc_id": "954b160cb87f10d2",
+    "source": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/html/files/core_state-c.html",
+    "file_name": "core_state-c.html",
+    "page_number": null,
+    "figure_label": "core state c",
+    "caption": null,
+    "nearby_text": "# core\\_state.c\n\nSummary\n\n| [core\\_state.c](#core_state.c)                    |                                                                         |\n|---------------------------------------------------|-------------------------------------------------------------------------|\n| [Description](#Description)                       | Simple state machines like this one are used in many embedded products. |\n| [Functions](#Functions)                           |                                                                         |\n| [core\\_bench\\_state](#core_bench_state)           | Benchmark function                                                      |\n| [core\\_init\\_state](#core_init_state)             | Initialize the input data for the state machine.                        |\n| [core\\_state\\_transition](#core_state_transition) | Actual state machine.                                                   |\n\n### Description\n\nSimple state machines like this one are used in many embedded products.\n\nFor more complex state machines, sometimes a state transition table implementation is used instead, trading speed of direct coding for ease of maintenance.\n\nSince the main goal of using a state machine in CoreMark is to excercise the switch/if behaviour, we are using a small moore machine.",
+    "extracted_text": "",
+    "summary_text": "Figure: core state c\nSection: core_state-c\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: vendor, eembc_coremark, docs, html, files, core_state-c.html\nNearby text: # core\\_state.c\n\nSummary\n\n| [core\\_state.c](#core_state.c) | |\n|---------------------------------------------------|-------------------------------------------------------------------------|\n| [Description](#Description) | Simple state machines like this one are used in many embedded products. |\n| [Functions](#Functions) | |\n| [core\\_bench\\_state](#core_bench_state) | Benchmark function |\n| [core\\_init\\_state](#core_init_state) | Initialize the input data for the state machine. |\n| [core\\_state\\_transition](#core_state_transition) | Actual state machine. |\n\n### Description\n\nSimple state machines like this one are used in many embedded products.\n\nFor more complex state machines, sometimes a state transition table implementation is used instead, trading speed of direct coding for ease of maintenance.\n\nSince the main goal of using a state machine in CoreMark is to excercise the switch/if behaviour, we are using a small moore machine.",
+    "image_path": null,
+    "section_path": [
+      "core_state-c"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "vendor",
+      "eembc_coremark",
+      "docs",
+      "html",
+      "files",
+      "core_state-c.html"
+    ],
+    "diagram_type": "state_machine",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "docling_picture",
+      "docling_json_path": ".ibex_store/docling/exports/954b160cb87f10d2.json",
+      "raw_node_keys": [
+        "annotations",
+        "captions",
+        "children",
+        "content_layer",
+        "footnotes",
+        "label",
+        "parent",
+        "prov",
+        "references",
+        "self_ref"
+      ]
+    }
+  },
+  {
+    "figure_id": "8d0cdbfccbbf2bbd",
+    "doc_id": "21e8937c1046419b",
+    "source": "docs/raw/opentitan/site/doxygen/header.html",
+    "file_name": "header.html",
+    "page_number": null,
+    "figure_label": "header",
+    "caption": "Logo",
+    "nearby_text": "| Logo     | $projectname $projectnumber  $projectbrief   | $projectbrief   | $searchbox   |\n|------------------------|----------------------------------------------|-----------------|--------------|\n| $searchbox             | $searchbox                                   |                 |              |",
+    "extracted_text": "",
+    "summary_text": "Figure: Logo\nSection: header\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, site, doxygen, header.html\nCaption: Logo\nNearby text: | Logo | $projectname $projectnumber $projectbrief | $projectbrief | $searchbox |\n|------------------------|----------------------------------------------|-----------------|--------------|\n| $searchbox | $searchbox | | |",
+    "image_path": null,
+    "section_path": [
+      "header"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "site",
+      "doxygen",
+      "header.html"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "docling_picture",
+      "docling_json_path": ".ibex_store/docling/exports/21e8937c1046419b.json",
+      "raw_node_keys": [
+        "annotations",
+        "captions",
+        "children",
+        "content_layer",
+        "footnotes",
+        "label",
+        "parent",
+        "prov",
+        "references",
+        "self_ref"
+      ]
+    }
+  },
+  {
+    "figure_id": "3ed071b23289dafa",
+    "doc_id": "9640686ea978ed0e",
+    "source": "docs/raw/pulp_axi/doc/axi_demux.png",
+    "file_name": "axi_demux.png",
+    "page_number": 1,
+    "figure_label": "axi demux",
+    "caption": null,
+    "nearby_text": "slv\\_aw\\_slv\\_aw\\_slv\\_aw slv\\_aw\\_s\n\nchan\\_i selectivalid\\_i ready\\_o\n\nAW\n\nspill\\_\n\nregister\n\n(optional)\n\n白\n\naw\\_id\n\n0q.1\n\n1'b1",
+    "extracted_text": "",
+    "summary_text": "Figure: axi demux\nPage: 1\nSection: axi_demux\nDiagram type: register_layout\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_demux.png\nNearby text: slv\\_aw\\_slv\\_aw\\_slv\\_aw slv\\_aw\\_s\n\nchan\\_i selectivalid\\_i ready\\_o\n\nAW\n\nspill\\_\n\nregister\n\n(optional)\n\n白\n\naw\\_id\n\n0q.1\n\n1'b1",
+    "image_path": "docs/raw/pulp_axi/doc/axi_demux.png",
+    "section_path": [
+      "axi_demux"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_demux.png"
+    ],
+    "diagram_type": "register_layout",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/9640686ea978ed0e.json"
+    }
+  },
+  {
+    "figure_id": "6e55fb26e9923018",
+    "doc_id": "88c1dde63bd3000f",
+    "source": "docs/raw/pulp_axi/doc/axi_lite_mux.png",
+    "file_name": "axi_lite_mux.png",
+    "page_number": 1,
+    "figure_label": "axi lite mux",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: axi lite mux\nPage: 1\nSection: axi_lite_mux\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_lite_mux.png",
+    "image_path": "docs/raw/pulp_axi/doc/axi_lite_mux.png",
+    "section_path": [
+      "axi_lite_mux"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_lite_mux.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/88c1dde63bd3000f.json"
+    }
+  },
+  {
+    "figure_id": "6e72657c3d482e39",
+    "doc_id": "c2fc20fdcd439416",
+    "source": "docs/raw/pulp_axi/doc/axi_lite_xbar.png",
+    "file_name": "axi_lite_xbar.png",
+    "page_number": 1,
+    "figure_label": "axi lite xbar",
+    "caption": null,
+    "nearby_text": "slv\\_port [3]\n\nar\\_addr addr\\_map\n\naw\\_addr addr\\_\n\naddr\\_\n\ndecode decode\n\naxi\\_lite\\_demux axi\\_\n\ndecerr axi\\_lite\\_mux\n\nmst\\_port [3]\n\ndefault\\_mst\\_port[3]\n\nslv\\_port [2]",
+    "extracted_text": "",
+    "summary_text": "Figure: axi lite xbar\nPage: 1\nSection: axi_lite_xbar\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_lite_xbar.png\nNearby text: slv\\_port [3]\n\nar\\_addr addr\\_map\n\naw\\_addr addr\\_\n\naddr\\_\n\ndecode decode\n\naxi\\_lite\\_demux axi\\_\n\ndecerr axi\\_lite\\_mux\n\nmst\\_port [3]\n\ndefault\\_mst\\_port[3]\n\nslv\\_port [2]",
+    "image_path": "docs/raw/pulp_axi/doc/axi_lite_xbar.png",
+    "section_path": [
+      "axi_lite_xbar"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_lite_xbar.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/c2fc20fdcd439416.json"
+    }
+  },
+  {
+    "figure_id": "b26800617baea7ec",
+    "doc_id": "f613b75a6dd5f908",
+    "source": "docs/raw/pulp_axi/doc/axi_mux.png",
+    "file_name": "axi_mux.png",
+    "page_number": 1,
+    "figure_label": "axi mux",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: axi mux\nPage: 1\nSection: axi_mux\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_mux.png",
+    "image_path": "docs/raw/pulp_axi/doc/axi_mux.png",
+    "section_path": [
+      "axi_mux"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_mux.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/f613b75a6dd5f908.json"
+    }
+  },
+  {
+    "figure_id": "b355742a28614a51",
+    "doc_id": "d8f090e373487115",
+    "source": "docs/raw/pulp_axi/doc/axi_xbar.png",
+    "file_name": "axi_xbar.png",
+    "page_number": 1,
+    "figure_label": "axi xbar",
+    "caption": null,
+    "nearby_text": "slv\\_port [3]\n\nLar\\_addr addr\\_map\n\naw\\_addr addr\\_\n\naddr\\_\n\ndecode decode\n\naxi demux\n\naxi\\_\n\ndecerr axi\n\nmux mst\\_port [3]\n\ndefault\\_mst\\_port[3]",
+    "extracted_text": "",
+    "summary_text": "Figure: axi xbar\nPage: 1\nSection: axi_xbar\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_xbar.png\nNearby text: slv\\_port [3]\n\nLar\\_addr addr\\_map\n\naw\\_addr addr\\_\n\naddr\\_\n\ndecode decode\n\naxi demux\n\naxi\\_\n\ndecerr axi\n\nmux mst\\_port [3]\n\ndefault\\_mst\\_port[3]",
+    "image_path": "docs/raw/pulp_axi/doc/axi_xbar.png",
+    "section_path": [
+      "axi_xbar"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_xbar.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/d8f090e373487115.json"
+    }
+  },
+  {
+    "figure_id": "1e2ff957f3b50963",
+    "doc_id": "eb3ac5fea3e2b7db",
+    "source": "docs/raw/opentitan/doc/opentitan-logo.png",
+    "file_name": "opentitan-logo.png",
+    "page_number": 1,
+    "figure_label": "opentitan logo",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: opentitan logo\nPage: 1\nSection: opentitan-logo\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, opentitan-logo.png",
+    "image_path": "docs/raw/opentitan/doc/opentitan-logo.png",
+    "section_path": [
+      "opentitan-logo"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "opentitan-logo.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/eb3ac5fea3e2b7db.json"
+    }
+  },
+  {
+    "figure_id": "90862f7343853390",
+    "doc_id": "1e6933f8f0ea1c4a",
+    "source": "docs/raw/opentitan/util/dvsim/doc/architecture.png",
+    "file_name": "architecture.png",
+    "page_number": 1,
+    "figure_label": "architecture",
+    "caption": null,
+    "nearby_text": "Launcher\n\nScheduler\n\nTimer",
+    "extracted_text": "",
+    "summary_text": "Figure: architecture\nPage: 1\nSection: architecture\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: raw, opentitan, util, dvsim, doc, architecture.png\nNearby text: Launcher\n\nScheduler\n\nTimer",
+    "image_path": "docs/raw/opentitan/util/dvsim/doc/architecture.png",
+    "section_path": [
+      "architecture"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "util",
+      "dvsim",
+      "doc",
+      "architecture.png"
+    ],
+    "diagram_type": "block_diagram",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/1e6933f8f0ea1c4a.json"
+    }
+  },
+  {
+    "figure_id": "503c3705a473caf5",
+    "doc_id": "969c3acc3d44be00",
+    "source": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/balance_O0_joined.png",
+    "file_name": "balance_O0_joined.png",
+    "page_number": 1,
+    "figure_label": "balance O0 joined",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: balance O0 joined\nPage: 1\nSection: balance_O0_joined\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: opentitan, sw, vendor, eembc_coremark, docs, balance_o0_joined.png",
+    "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/balance_O0_joined.png",
+    "section_path": [
+      "balance_O0_joined"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "opentitan",
+      "sw",
+      "vendor",
+      "eembc_coremark",
+      "docs",
+      "balance_o0_joined.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/969c3acc3d44be00.json"
+    }
+  },
+  {
+    "figure_id": "70b0504c4316c103",
+    "doc_id": "240dc2ccca671e26",
+    "source": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/coremark_profile_o0_joined.png",
+    "file_name": "coremark_profile_o0_joined.png",
+    "page_number": 1,
+    "figure_label": "coremark profile o0 joined",
+    "caption": null,
+    "nearby_text": "Applications Places System\n\nFile\n\nView\n\nSettings\n\nHelp\n\nSearch:\n\nSelf\n\nSource File\n\n29.77core\\_matrix.c\n\n29.03core\\_list\\_join.c",
+    "extracted_text": "",
+    "summary_text": "Figure: coremark profile o0 joined\nPage: 1\nSection: coremark_profile_o0_joined\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: opentitan, sw, vendor, eembc_coremark, docs, coremark_profile_o0_joined.png\nNearby text: Applications Places System\n\nFile\n\nView\n\nSettings\n\nHelp\n\nSearch:\n\nSelf\n\nSource File\n\n29.77core\\_matrix.c\n\n29.03core\\_list\\_join.c",
+    "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/coremark_profile_o0_joined.png",
+    "section_path": [
+      "coremark_profile_o0_joined"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "opentitan",
+      "sw",
+      "vendor",
+      "eembc_coremark",
+      "docs",
+      "coremark_profile_o0_joined.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/240dc2ccca671e26.json"
+    }
+  },
+  {
+    "figure_id": "7974bd70bdd1fa9f",
+    "doc_id": "51440a0ba5da3b6f",
+    "source": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/html/files/docs/core_state.png",
+    "file_name": "core_state.png",
+    "page_number": 1,
+    "figure_label": "core state",
+    "caption": null,
+    "nearby_text": "digit\n\nINT\n\nsepatator\n\nVALD\n\ndot digit\n\nFLOAT\n\n/separator\n\nOther\n\nOther separator\n\nSTART",
+    "extracted_text": "",
+    "summary_text": "Figure: core state\nPage: 1\nSection: core_state\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: eembc_coremark, docs, html, files, docs, core_state.png\nNearby text: digit\n\nINT\n\nsepatator\n\nVALD\n\ndot digit\n\nFLOAT\n\n/separator\n\nOther\n\nOther separator\n\nSTART",
+    "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/html/files/docs/core_state.png",
+    "section_path": [
+      "core_state"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "eembc_coremark",
+      "docs",
+      "html",
+      "files",
+      "docs",
+      "core_state.png"
+    ],
+    "diagram_type": "state_machine",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/51440a0ba5da3b6f.json"
+    }
+  },
+  {
+    "figure_id": "2166a63bb6b80a7c",
+    "doc_id": "268b0d38400af390",
+    "source": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/fi_sim_cw340_setup.png",
+    "file_name": "fi_sim_cw340_setup.png",
+    "page_number": 1,
+    "figure_label": "fi sim cw340 setup",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: fi sim cw340 setup\nPage: 1\nSection: fi_sim_cw340_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, tests, penetrationtests, doc, fi_sim_cw340_setup.png",
+    "image_path": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/fi_sim_cw340_setup.png",
+    "section_path": [
+      "fi_sim_cw340_setup"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "sw",
+      "device",
+      "tests",
+      "penetrationtests",
+      "doc",
+      "fi_sim_cw340_setup.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/268b0d38400af390.json"
+    }
+  },
+  {
+    "figure_id": "d5f0cfb3856502a4",
+    "doc_id": "19377d7257b4b531",
+    "source": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/pentest_setup.png",
+    "file_name": "pentest_setup.png",
+    "page_number": 1,
+    "figure_label": "pentest setup",
+    "caption": null,
+    "nearby_text": "Pentest Framework\n\nResponse\n\nConfiguration\n\nTrigger SCA/ FI Channel\n\n## ot-sca Side-Channel &amp; Fl Evaluation Framework\n\nResponse\n\n## Configuration",
+    "extracted_text": "",
+    "summary_text": "Figure: pentest setup\nPage: 1\nSection: pentest_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, tests, penetrationtests, doc, pentest_setup.png\nNearby text: Pentest Framework\n\nResponse\n\nConfiguration\n\nTrigger SCA/ FI Channel\n\n## ot-sca Side-Channel &amp; Fl Evaluation Framework\n\nResponse\n\n## Configuration",
+    "image_path": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/pentest_setup.png",
+    "section_path": [
+      "pentest_setup"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "sw",
+      "device",
+      "tests",
+      "penetrationtests",
+      "doc",
+      "pentest_setup.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/19377d7257b4b531.json"
+    }
+  },
+  {
+    "figure_id": "c7cf6573f3436ea1",
+    "doc_id": "3b41e048e848c52f",
+    "source": "docs/raw/opentitan/sw/device/silicon_creator/rom/doc/CW310_setup.png",
+    "file_name": "CW310_setup.png",
+    "page_number": 1,
+    "figure_label": "CW310 setup",
+    "caption": null,
+    "nearby_text": "ChipWhispererCW310\n\nSVBrrunlator ulator\n\nJ11\n\n20490\n\nUSB-CPower\n\nBergen\n\nBoard\n\nJ8\n\nJ13\n\nJ9",
+    "extracted_text": "",
+    "summary_text": "Figure: CW310 setup\nPage: 1\nSection: CW310_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, silicon_creator, rom, doc, cw310_setup.png\nNearby text: ChipWhispererCW310\n\nSVBrrunlator ulator\n\nJ11\n\n20490\n\nUSB-CPower\n\nBergen\n\nBoard\n\nJ8\n\nJ13\n\nJ9",
+    "image_path": "docs/raw/opentitan/sw/device/silicon_creator/rom/doc/CW310_setup.png",
+    "section_path": [
+      "CW310_setup"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "sw",
+      "device",
+      "silicon_creator",
+      "rom",
+      "doc",
+      "cw310_setup.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/3b41e048e848c52f.json"
+    }
+  },
+  {
+    "figure_id": "bc6e91340af54571",
+    "doc_id": "dc39d4561ca7b818",
+    "source": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/vendor/google_riscv-dv/docs/source/trace_csv.png",
+    "file_name": "trace_csv.png",
+    "page_number": 1,
+    "figure_label": "trace csv",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: trace csv\nPage: 1\nSection: trace_csv\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: lowrisc_ibex, vendor, google_riscv-dv, docs, source, trace_csv.png",
+    "image_path": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/vendor/google_riscv-dv/docs/source/trace_csv.png",
+    "section_path": [
+      "trace_csv"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "lowrisc_ibex",
+      "vendor",
+      "google_riscv-dv",
+      "docs",
+      "source",
+      "trace_csv.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/dc39d4561ca7b818.json"
+    }
+  },
+  {
+    "figure_id": "bd027a2e85396be6",
+    "doc_id": "d338dca2e3461f7f",
+    "source": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/doc/03_reference/images/dv-flow.png",
+    "file_name": "dv-flow.png",
+    "page_number": 1,
+    "figure_label": "dv flow",
+    "caption": null,
+    "nearby_text": "make gen\n\nRandom instruction\n\ngenerator\n\nAssembly programs\n\nmake gcc\\_compile\n\nGCC\n\nTest compile\n\nbinary make iss\\_sim\n\nISS\n\nsimulation",
+    "extracted_text": "",
+    "summary_text": "Figure: dv flow\nPage: 1\nSection: dv-flow\nDiagram type: flowchart\nComponent scope: ibex\nSource scope: vendor, lowrisc_ibex, doc, 03_reference, images, dv-flow.png\nNearby text: make gen\n\nRandom instruction\n\ngenerator\n\nAssembly programs\n\nmake gcc\\_compile\n\nGCC\n\nTest compile\n\nbinary make iss\\_sim\n\nISS\n\nsimulation",
+    "image_path": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/doc/03_reference/images/dv-flow.png",
+    "section_path": [
+      "dv-flow"
+    ],
+    "component_scope": [
+      "ibex"
+    ],
+    "source_scope": [
+      "vendor",
+      "lowrisc_ibex",
+      "doc",
+      "03_reference",
+      "images",
+      "dv-flow.png"
+    ],
+    "diagram_type": "flowchart",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/d338dca2e3461f7f.json"
+    }
+  },
+  {
+    "figure_id": "003503cf921c1285",
+    "doc_id": "41c79144f240269f",
+    "source": "docs/raw/opentitan/hw/top_earlgrey/doc/earlgrey.png",
+    "file_name": "earlgrey.png",
+    "page_number": 1,
+    "figure_label": "earlgrey",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: earlgrey\nPage: 1\nSection: earlgrey\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, hw, top_earlgrey, doc, earlgrey.png",
+    "image_path": "docs/raw/opentitan/hw/top_earlgrey/doc/earlgrey.png",
+    "section_path": [
+      "earlgrey"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "hw",
+      "top_earlgrey",
+      "doc",
+      "earlgrey.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/41c79144f240269f.json"
+    }
+  },
+  {
+    "figure_id": "ef3b2eb30f91f5d2",
+    "doc_id": "adc8e9e55b632624",
+    "source": "docs/raw/opentitan/hw/top_earlgrey/ip/ast/doc/top_diagram.png",
+    "file_name": "top_diagram.png",
+    "page_number": 1,
+    "figure_label": "top diagram",
+    "caption": null,
+    "nearby_text": "top\\_earlgrey\\_asic",
+    "extracted_text": "",
+    "summary_text": "Figure: top diagram\nPage: 1\nSection: top_diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: hw, top_earlgrey, ip, ast, doc, top_diagram.png\nNearby text: top\\_earlgrey\\_asic",
+    "image_path": "docs/raw/opentitan/hw/top_earlgrey/ip/ast/doc/top_diagram.png",
+    "section_path": [
+      "top_diagram"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "hw",
+      "top_earlgrey",
+      "ip",
+      "ast",
+      "doc",
+      "top_diagram.png"
+    ],
+    "diagram_type": "block_diagram",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/adc8e9e55b632624.json"
+    }
+  },
+  {
+    "figure_id": "89a2054af56aa39b",
+    "doc_id": "3dce450c583cf489",
+    "source": "docs/raw/opentitan/hw/top_darjeeling/ip/ast/doc/top_diagram.png",
+    "file_name": "top_diagram.png",
+    "page_number": 1,
+    "figure_label": "top diagram",
+    "caption": null,
+    "nearby_text": "top\\_earlgrey\\_asic",
+    "extracted_text": "",
+    "summary_text": "Figure: top diagram\nPage: 1\nSection: top_diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: hw, top_darjeeling, ip, ast, doc, top_diagram.png\nNearby text: top\\_earlgrey\\_asic",
+    "image_path": "docs/raw/opentitan/hw/top_darjeeling/ip/ast/doc/top_diagram.png",
+    "section_path": [
+      "top_diagram"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "hw",
+      "top_darjeeling",
+      "ip",
+      "ast",
+      "doc",
+      "top_diagram.png"
+    ],
+    "diagram_type": "block_diagram",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/3dce450c583cf489.json"
+    }
+  },
+  {
+    "figure_id": "bf75c3aadad91ce2",
+    "doc_id": "5d59806c69cf9eef",
+    "source": "docs/raw/opentitan/doc/getting_started/hyperdebug_setup.png",
+    "file_name": "hyperdebug_setup.png",
+    "page_number": 1,
+    "figure_label": "hyperdebug setup",
+    "caption": null,
+    "nearby_text": "ST-Link\n\nSerial console:\n\n/dev/ttyACMO\n\nNO\n\nNUCLEO\n\nR\n\nRed and blue indicatesDFUmode\n\nGND\n\nJSB\\_C\n\nACHGR",
+    "extracted_text": "",
+    "summary_text": "Figure: hyperdebug setup\nPage: 1\nSection: hyperdebug_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, getting_started, hyperdebug_setup.png\nNearby text: ST-Link\n\nSerial console:\n\n/dev/ttyACMO\n\nNO\n\nNUCLEO\n\nR\n\nRed and blue indicatesDFUmode\n\nGND\n\nJSB\\_C\n\nACHGR",
+    "image_path": "docs/raw/opentitan/doc/getting_started/hyperdebug_setup.png",
+    "section_path": [
+      "hyperdebug_setup"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "getting_started",
+      "hyperdebug_setup.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/5d59806c69cf9eef.json"
+    }
+  },
+  {
+    "figure_id": "5b88db5f29f99da8",
+    "doc_id": "df3d1d7b518f859a",
+    "source": "docs/raw/opentitan/doc/images/otboot.jpg",
+    "file_name": "otboot.jpg",
+    "page_number": 1,
+    "figure_label": "otboot",
+    "caption": null,
+    "nearby_text": "A22323\n\n华opentitan oHertitan\n\nDOOT SUCCEiSTul!\n\n828222E",
+    "extracted_text": "",
+    "summary_text": "Figure: otboot\nPage: 1\nSection: otboot\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otboot.jpg\nNearby text: A22323\n\n华opentitan oHertitan\n\nDOOT SUCCEiSTul!\n\n828222E",
+    "image_path": "docs/raw/opentitan/doc/images/otboot.jpg",
+    "section_path": [
+      "otboot"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "images",
+      "otboot.jpg"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/df3d1d7b518f859a.json"
+    }
+  },
+  {
+    "figure_id": "d47fe034b28d2504",
+    "doc_id": "5c33dbfbbb9a4624",
+    "source": "docs/raw/opentitan/doc/images/otbot.png",
+    "file_name": "otbot.png",
+    "page_number": 1,
+    "figure_label": "otbot",
+    "caption": null,
+    "nearby_text": "4",
+    "extracted_text": "",
+    "summary_text": "Figure: otbot\nPage: 1\nSection: otbot\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otbot.png\nNearby text: 4",
+    "image_path": "docs/raw/opentitan/doc/images/otbot.png",
+    "section_path": [
+      "otbot"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "images",
+      "otbot.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/5c33dbfbbb9a4624.json"
+    }
+  },
+  {
+    "figure_id": "ab1e5dbfcd06260b",
+    "doc_id": "cf5f16db0ded6c95",
+    "source": "docs/raw/opentitan/doc/images/otlogo.png",
+    "file_name": "otlogo.png",
+    "page_number": 1,
+    "figure_label": "otlogo",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: otlogo\nPage: 1\nSection: otlogo\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otlogo.png",
+    "image_path": "docs/raw/opentitan/doc/images/otlogo.png",
+    "section_path": [
+      "otlogo"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "images",
+      "otlogo.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/cf5f16db0ded6c95.json"
+    }
+  },
+  {
+    "figure_id": "9d60c457457873a5",
+    "doc_id": "8dca28928af3d68c",
+    "source": "docs/raw/opentitan/doc/images/ottop.png",
+    "file_name": "ottop.png",
+    "page_number": 1,
+    "figure_label": "ottop",
+    "caption": null,
+    "nearby_text": "中",
+    "extracted_text": "",
+    "summary_text": "Figure: ottop\nPage: 1\nSection: ottop\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, ottop.png\nNearby text: 中",
+    "image_path": "docs/raw/opentitan/doc/images/ottop.png",
+    "section_path": [
+      "ottop"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "images",
+      "ottop.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/8dca28928af3d68c.json"
+    }
+  },
+  {
+    "figure_id": "cc5cc28bb76fa0a9",
+    "doc_id": "7f9e9ca8247f5ff3",
+    "source": "docs/raw/opentitan/doc/security/cryptolib/drbg_mechanism.png",
+    "file_name": "drbg_mechanism.png",
+    "page_number": 1,
+    "figure_label": "drbg mechanism",
+    "caption": null,
+    "nearby_text": "Personalization String\n\nNonce\n\nInstantiate\n\nFunction\n\n士一\n\nReseed\n\nFunction\n\nInternal State\n\nError\n\nState",
+    "extracted_text": "",
+    "summary_text": "Figure: drbg mechanism\nPage: 1\nSection: drbg_mechanism\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: raw, opentitan, doc, security, cryptolib, drbg_mechanism.png\nNearby text: Personalization String\n\nNonce\n\nInstantiate\n\nFunction\n\n士一\n\nReseed\n\nFunction\n\nInternal State\n\nError\n\nState",
+    "image_path": "docs/raw/opentitan/doc/security/cryptolib/drbg_mechanism.png",
+    "section_path": [
+      "drbg_mechanism"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "doc",
+      "security",
+      "cryptolib",
+      "drbg_mechanism.png"
+    ],
+    "diagram_type": "state_machine",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/7f9e9ca8247f5ff3.json"
+    }
+  },
+  {
+    "figure_id": "9532eb7f9d8dcd51",
+    "doc_id": "f8f3f4db8cf18c2f",
+    "source": "docs/raw/opentitan/doc/security/cryptolib/nist_sec_strength_recommendations.png",
+    "file_name": "nist_sec_strength_recommendations.png",
+    "page_number": 1,
+    "figure_label": "nist sec strength recommendations",
+    "caption": null,
+    "nearby_text": "Table 4: Security strength n time frames\n\n| Security Strength   | Security Strength                                                        | Through 2030   | 2031 and Beyond   |\n|---------------------|--------------------------------------------------------------------------|----------------|-------------------|\n| <112                | Applying protection                                                      | Disallowed     | Disallowed        |\n| <112                | Processing                                                               | Legacy use     | Legacy use        |\n| 112                 | Applying protection                                                      | Acceptable     | Disallowed        |\n| 112                 | Processing                                                               | Acceptable     | Legacy I use      |\n| 128                 | Applying protection and processing information that is already protected | Acceptable     | Acceptable        |\n| 192                 | Applying protection and processing information that is already protected | Acceptable     | Acceptable        |\n| 256                 | Applying protection and processing information that is already protected | Acceptable     | Acceptable        |",
+    "extracted_text": "",
+    "summary_text": "Figure: nist sec strength recommendations\nPage: 1\nSection: nist_sec_strength_recommendations\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, doc, security, cryptolib, nist_sec_strength_recommendations.png\nNearby text: Table 4: Security strength n time frames\n\n| Security Strength | Security Strength | Through 2030 | 2031 and Beyond |\n|---------------------|--------------------------------------------------------------------------|----------------|-------------------|\n| <112 | Applying protection | Disallowed | Disallowed |\n| <112 | Processing | Legacy use | Legacy use |\n| 112 | Applying protection | Acceptable | Disallowed |\n| 112 | Processing | Acceptable | Legacy I use |\n| 128 | Applying protection and processing information that is already protected | Acceptable | Acceptable |\n| 192 | Applying protection and processing information that is already protected | Acceptable | Acceptable |\n| 256 | Applying protection and processing information that is already protected | Acceptable | Acceptable |",
+    "image_path": "docs/raw/opentitan/doc/security/cryptolib/nist_sec_strength_recommendations.png",
+    "section_path": [
+      "nist_sec_strength_recommendations"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "doc",
+      "security",
+      "cryptolib",
+      "nist_sec_strength_recommendations.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/f8f3f4db8cf18c2f.json"
+    }
+  },
+  {
+    "figure_id": "a867281f8b5fe8fe",
+    "doc_id": "93a1e139a042f520",
+    "source": "docs/raw/opentitan/doc/getting_started/install_vivado/features.png",
+    "file_name": "features.png",
+    "page_number": 1,
+    "figure_label": "features",
+    "caption": null,
+    "nearby_text": "## Xilinx Unified 2020.2 Installer - Vivado HL Design Edition\n\n## Vivado HL Design Edition\n\nCustomize your installation by (de)selecting items in the tree below. Moving cursor over selections below provide additional information.\n\n口\n\nVivado HL Design Edition includes the full complement of Vivado Design Suite tools for design, including C-based design with Vitis High-Level Synthesis, implementation, verification and device programming. Complete device support, cable drivers and Documentation Navigator are included. Users can optionally add \"Xilinx Add-On for MATLAB &amp; Simulink\" that includes both Model Composer and System Generator.\n\n- [x] Design Tools\n\n- [x] Vivado Design Suite\n\n- [ ] Add-OnforMATLABandSimulink\n\n- [x] DocNav",
+    "extracted_text": "",
+    "summary_text": "Figure: features\nPage: 1\nSection: features\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, doc, getting_started, install_vivado, features.png\nNearby text: ## Xilinx Unified 2020.2 Installer - Vivado HL Design Edition\n\n## Vivado HL Design Edition\n\nCustomize your installation by (de)selecting items in the tree below. Moving cursor over selections below provide additional information.\n\n口\n\nVivado HL Design Edition includes the full complement of Vivado Design Suite tools for design, including C-based design with Vitis High-Level Synthesis, implementation, verification and device programming. Complete device support, cable drivers and Documentation Navigator are included. Users can optionally add \"Xilinx Add-On for MATLAB &amp; Simulink\" that includes both Model Composer and System Generator.\n\n- [x] Design Tools\n\n- [x] Vivado Design Suite\n\n- [ ] Add-OnforMATLABandSimulink\n\n- [x] DocNav",
+    "image_path": "docs/raw/opentitan/doc/getting_started/install_vivado/features.png",
+    "section_path": [
+      "features"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "doc",
+      "getting_started",
+      "install_vivado",
+      "features.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/93a1e139a042f520.json"
+    }
+  },
+  {
+    "figure_id": "0b0bf9adeaf0b4e0",
+    "doc_id": "f0d02c7bb64ee0e0",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/Back_to_Back_Memory_Transaction.png",
+    "file_name": "Back_to_Back_Memory_Transaction.png",
+    "page_number": 1,
+    "figure_label": "Back to Back Memory Transaction",
+    "caption": null,
+    "nearby_text": "- clk data addr 0 data\\_V wdata 0 data a  req. data\\_gnt\\_ data rvalid data rdata data we data be  (\n\nAddr1\n\nAddr2\n\nWDatal\n\nWdata2\n\nRData1\n\nRData2\n\nWE1\n\nWE2\n\nBE1",
+    "extracted_text": "",
+    "summary_text": "Figure: Back to Back Memory Transaction\nPage: 1\nSection: Back_to_Back_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, back_to_back_memory_transaction.png\nNearby text: - clk data addr 0 data\\_V wdata 0 data a req. data\\_gnt\\_ data rvalid data rdata data we data be (\n\nAddr1\n\nAddr2\n\nWDatal\n\nWdata2\n\nRData1\n\nRData2\n\nWE1\n\nWE2\n\nBE1",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/Back_to_Back_Memory_Transaction.png",
+    "section_path": [
+      "Back_to_Back_Memory_Transaction"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "back_to_back_memory_transaction.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/f0d02c7bb64ee0e0.json"
+    }
+  },
+  {
+    "figure_id": "873ccc8325a1285d",
+    "doc_id": "75106f6ccf03ddb9",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/Basic_Memory_Transaction.png",
+    "file_name": "Basic_Memory_Transaction.png",
+    "page_number": 1,
+    "figure_label": "Basic Memory Transaction",
+    "caption": null,
+    "nearby_text": "clk\n\ndata\\_addr\\_\n\nAddress\n\ndata\\_! wdata\n\nWData\n\ndata req. O\n\ndata gnt\n\ndata\\_rvalid\n\ndata a rdata\n\nRData",
+    "extracted_text": "",
+    "summary_text": "Figure: Basic Memory Transaction\nPage: 1\nSection: Basic_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, basic_memory_transaction.png\nNearby text: clk\n\ndata\\_addr\\_\n\nAddress\n\ndata\\_! wdata\n\nWData\n\ndata req. O\n\ndata gnt\n\ndata\\_rvalid\n\ndata a rdata\n\nRData",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/Basic_Memory_Transaction.png",
+    "section_path": [
+      "Basic_Memory_Transaction"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "basic_memory_transaction.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/75106f6ccf03ddb9.json"
+    }
+  },
+  {
+    "figure_id": "1cb959edaed48819",
+    "doc_id": "d6455887baa4316c",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Block_Diagram.png",
+    "file_name": "CV32E40P_Block_Diagram.png",
+    "page_number": 1,
+    "figure_label": "CV32E40P Block Diagram",
+    "caption": null,
+    "nearby_text": "",
+    "extracted_text": "",
+    "summary_text": "Figure: CV32E40P Block Diagram\nPage: 1\nSection: CV32E40P_Block_Diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, cv32e40p_block_diagram.png",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Block_Diagram.png",
+    "section_path": [
+      "CV32E40P_Block_Diagram"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "cv32e40p_block_diagram.png"
+    ],
+    "diagram_type": "block_diagram",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/d6455887baa4316c.json"
+    }
+  },
+  {
+    "figure_id": "cc283e599a707f15",
+    "doc_id": "64aec49fec44e14b",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Pipeline.png",
+    "file_name": "CV32E40P_Pipeline.png",
+    "page_number": 1,
+    "figure_label": "CV32E40P Pipeline",
+    "caption": null,
+    "nearby_text": "Instruction Interface rvalid\n\naddr\n\n+\n\nPrefetch\n\nBuffer valid\n\nif\\_ready if\\_valid\n\nIF\n\nID\n\nC\n\nE",
+    "extracted_text": "",
+    "summary_text": "Figure: CV32E40P Pipeline\nPage: 1\nSection: CV32E40P_Pipeline\nDiagram type: flowchart\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, cv32e40p_pipeline.png\nNearby text: Instruction Interface rvalid\n\naddr\n\n+\n\nPrefetch\n\nBuffer valid\n\nif\\_ready if\\_valid\n\nIF\n\nID\n\nC\n\nE",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Pipeline.png",
+    "section_path": [
+      "CV32E40P_Pipeline"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "cv32e40p_pipeline.png"
+    ],
+    "diagram_type": "flowchart",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/64aec49fec44e14b.json"
+    }
+  },
+  {
+    "figure_id": "d77cf49f7707f337",
+    "doc_id": "675c6db232054176",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/Events_PCCR_PCMR_PCER.png",
+    "file_name": "Events_PCCR_PCMR_PCER.png",
+    "page_number": 1,
+    "figure_label": "Events PCCR PCMR PCER",
+    "caption": null,
+    "nearby_text": "31\n\n## Event Sources\n\nPCER\n\nPCMR[0]\n\n+\n\nPCCR",
+    "extracted_text": "",
+    "summary_text": "Figure: Events PCCR PCMR PCER\nPage: 1\nSection: Events_PCCR_PCMR_PCER\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, events_pccr_pcmr_pcer.png\nNearby text: 31\n\n## Event Sources\n\nPCER\n\nPCMR[0]\n\n+\n\nPCCR",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/Events_PCCR_PCMR_PCER.png",
+    "section_path": [
+      "Events_PCCR_PCMR_PCER"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "events_pccr_pcmr_pcer.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/675c6db232054176.json"
+    }
+  },
+  {
+    "figure_id": "e2a24ded7b928694",
+    "doc_id": "1838c36291c1e581",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/ImperasDV_diagram_May_2023-reduced.jpg",
+    "file_name": "ImperasDV_diagram_May_2023-reduced.jpg",
+    "page_number": 1,
+    "figure_label": "ImperasDV diagram May 2023 reduced",
+    "caption": null,
+    "nearby_text": "## RISC-V ProcessorVerificationwithImperasDV",
+    "extracted_text": "",
+    "summary_text": "Figure: ImperasDV diagram May 2023 reduced\nPage: 1\nSection: ImperasDV_diagram_May_2023-reduced\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, imperasdv_diagram_may_2023-reduced.jpg\nNearby text: ## RISC-V ProcessorVerificationwithImperasDV",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/ImperasDV_diagram_May_2023-reduced.jpg",
+    "section_path": [
+      "ImperasDV_diagram_May_2023-reduced"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "imperasdv_diagram_may_2023-reduced.jpg"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/1838c36291c1e581.json"
+    }
+  },
+  {
+    "figure_id": "e17090d09daa8637",
+    "doc_id": "52a7d32d634c6ed0",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/openhw-landscape.png",
+    "file_name": "openhw-landscape.png",
+    "page_number": 1,
+    "figure_label": "openhw landscape",
+    "caption": null,
+    "nearby_text": "## GROUP OPENHW ® PrOVEN PROCESSOR IP",
+    "extracted_text": "",
+    "summary_text": "Figure: openhw landscape\nPage: 1\nSection: openhw-landscape\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, openhw-landscape.png\nNearby text: ## GROUP OPENHW ® PrOVEN PROCESSOR IP",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/openhw-landscape.png",
+    "section_path": [
+      "openhw-landscape"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "openhw-landscape.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/52a7d32d634c6ed0.json"
+    }
+  },
+  {
+    "figure_id": "3259601e760deab6",
+    "doc_id": "2db8395ec2caa473",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/riscv_prefetch_buffer.png",
+    "file_name": "riscv_prefetch_buffer.png",
+    "page_number": 1,
+    "figure_label": "riscv prefetch buffer",
+    "caption": null,
+    "nearby_text": "## riscv\\_if\\_stage",
+    "extracted_text": "",
+    "summary_text": "Figure: riscv prefetch buffer\nPage: 1\nSection: riscv_prefetch_buffer\nDiagram type: flowchart\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, riscv_prefetch_buffer.png\nNearby text: ## riscv\\_if\\_stage",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/riscv_prefetch_buffer.png",
+    "section_path": [
+      "riscv_prefetch_buffer"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "riscv_prefetch_buffer.png"
+    ],
+    "diagram_type": "flowchart",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/2db8395ec2caa473.json"
+    }
+  },
+  {
+    "figure_id": "06eb0b7f82b2854e",
+    "doc_id": "287db73135154ec7",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/rtl_freeze_rules.png",
+    "file_name": "rtl_freeze_rules.png",
+    "page_number": 1,
+    "figure_label": "rtl freeze rules",
+    "caption": null,
+    "nearby_text": "not-LEC\n\n## CV32E40P\n\nPULP\\_XPULP\n\nPULP\\_CLUSTER\n\nFPU\n\nPULP\\_ZFINX\n\neq. change marchid\n\nmimpid not-LEC eq. change\n\n## CV32E40P",
+    "extracted_text": "",
+    "summary_text": "Figure: rtl freeze rules\nPage: 1\nSection: rtl_freeze_rules\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, rtl_freeze_rules.png\nNearby text: not-LEC\n\n## CV32E40P\n\nPULP\\_XPULP\n\nPULP\\_CLUSTER\n\nFPU\n\nPULP\\_ZFINX\n\neq. change marchid\n\nmimpid not-LEC eq. change\n\n## CV32E40P",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/rtl_freeze_rules.png",
+    "section_path": [
+      "rtl_freeze_rules"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "rtl_freeze_rules.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/287db73135154ec7.json"
+    }
+  },
+  {
+    "figure_id": "5c16343370690648",
+    "doc_id": "5ab68aecbafd138f",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/Slow_Response_Memory_Transaction.png",
+    "file_name": "Slow_Response_Memory_Transaction.png",
+    "page_number": 1,
+    "figure_label": "Slow Response Memory Transaction",
+    "caption": null,
+    "nearby_text": "clk\n\ndata addr\n\nAddress\n\n- data wdata\n\nWData\n\ndata\n\n\\_req\n\ndata gnt\n\ndata\\_ rvalid\n\ndata rdata",
+    "extracted_text": "",
+    "summary_text": "Figure: Slow Response Memory Transaction\nPage: 1\nSection: Slow_Response_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, slow_response_memory_transaction.png\nNearby text: clk\n\ndata addr\n\nAddress\n\n- data wdata\n\nWData\n\ndata\n\n\\_req\n\ndata gnt\n\ndata\\_ rvalid\n\ndata rdata",
+    "image_path": "docs/raw/openhw_cv32e40p/docs/images/Slow_Response_Memory_Transaction.png",
+    "section_path": [
+      "Slow_Response_Memory_Transaction"
+    ],
+    "component_scope": [
+      "unknown"
+    ],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "slow_response_memory_transaction.png"
+    ],
+    "diagram_type": "generic_figure",
+    "metadata": {
+      "parser": "docling",
+      "origin_kind": "source_image",
+      "docling_json_path": ".ibex_store/docling/exports/5ab68aecbafd138f.json"
+    }
+  }
+]

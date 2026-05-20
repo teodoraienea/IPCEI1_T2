@@ -1,0 +1,175 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "otboot",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 10667723303551910251,
+    "filename": "otboot.jpg"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.666666666666668,
+            "t": 90.66666666666669,
+            "r": 117.33333333333333,
+            "b": 45.666666666666686,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "A22323",
+      "text": "A22323"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 490.3333333333333,
+            "t": 200.66666666666666,
+            "r": 585.0,
+            "b": 180.33333333333334,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 517.0,
+            "t": 164.66666666666666,
+            "r": 564.0,
+            "b": 158.0,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            11,
+            20
+          ]
+        }
+      ],
+      "orig": "\u534eopentitan oHertitan",
+      "text": "\u534eopentitan oHertitan"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 501.3333333333333,
+            "t": 156.0,
+            "r": 580.3333333333334,
+            "b": 151.66666666666666,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "DOOT SUCCEiSTul!",
+      "text": "DOOT SUCCEiSTul!"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 543.6666666666666,
+            "t": 73.33333333333331,
+            "r": 595.3333333333334,
+            "b": 58.666666666666686,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "828222E",
+      "text": "828222E"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 640.0,
+        "height": 353.0
+      },
+      "page_no": 1
+    }
+  }
+}

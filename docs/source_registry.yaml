@@ -1,0 +1,68 @@
+version: 1
+project: ibex-rag-corpus
+
+sources:
+  - id: opentitan_github
+    title: lowRISC OpenTitan GitHub repository
+    category: opentitan
+    source_type: git
+    open_source: true
+    priority: critical
+    url: https://github.com/lowRISC/opentitan
+    local_dir: opentitan
+    component_scope: [opentitan, ibex, ip_blocks]
+    content_types: [markdown, rst, hjson, rtl, scripts]
+    ingestion_hint: repo_clone
+    notes: Main OpenTitan source.
+
+  - id: opentitan_docs
+    title: OpenTitan documentation portal
+    category: opentitan
+    source_type: html
+    open_source: true
+    priority: high
+    url: https://opentitan.org/book/doc/sections/opentitan.html
+    local_dir: opentitan_docs
+    component_scope: [opentitan, soc, security]
+    content_types: [html, prose, tables]
+    ingestion_hint: html_crawl
+    notes: Optional docs portal mirror.
+
+  - id: pulp_axi_github
+    title: PULP platform AXI repository
+    category: pulp_axi
+    source_type: git
+    open_source: true
+    priority: high
+    url: https://github.com/pulp-platform/axi
+    local_dir: pulp_axi
+    component_scope: [axi, interconnect, pulp]
+    content_types: [markdown, rst, rtl, scripts]
+    ingestion_hint: repo_clone
+    notes: AXI-focused open-source hardware repo.
+
+  - id: openhw_cv32e40p
+    title: OpenHW Group CV32E40P repository
+    category: openhw
+    source_type: git
+    open_source: true
+    priority: high
+    url: https://github.com/openhwgroup/cv32e40p
+    local_dir: openhw_cv32e40p
+    component_scope: [cv32e40p, core-v, riscv]
+    content_types: [markdown, rst, rtl, docs]
+    ingestion_hint: repo_clone
+    notes: Current OpenHW CPU-core source for the corpus.
+
+  - id: openhw_cva6
+    title: OpenHW Group CVA6 repository
+    category: openhw
+    source_type: git
+    open_source: true
+    priority: medium
+    url: https://github.com/openhwgroup/cva6
+    local_dir: openhw_cva6
+    component_scope: [cva6, core-v, riscv]
+    content_types: [markdown, rst, rtl, docs]
+    ingestion_hint: repo_clone
+    notes: Optional second OpenHW core source.

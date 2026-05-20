@@ -1,0 +1,72 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "openhw-landscape",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 12769163805197475239,
+    "filename": "openhw-landscape.png"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.1068522135417,
+            "t": 188.28125,
+            "r": 1006.1189778645834,
+            "b": 39.16249593098959,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "GROUP OPENHW \u00ae PrOVEN PROCESSOR IP",
+      "text": "GROUP OPENHW \u00ae PrOVEN PROCESSOR IP",
+      "level": 1
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 1020.0,
+        "height": 241.0
+      },
+      "page_no": 1
+    }
+  }
+}

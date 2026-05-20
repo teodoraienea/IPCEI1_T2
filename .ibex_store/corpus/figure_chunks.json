@@ -1,0 +1,1972 @@
+[
+  {
+    "chunk_id": "bcb8e3dc7fa6e23a",
+    "doc_id": "954b160cb87f10d2",
+    "source": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/html/files/core_state-c.html",
+    "source_type": "figure",
+    "file_name": "core_state-c.html",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "core_state-c",
+    "section_path": [
+      "core_state-c"
+    ],
+    "heading_level": 0,
+    "text": "Figure: core state c\nSection: core_state-c\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: vendor, eembc_coremark, docs, html, files, core_state-c.html\nNearby text: # core\\_state.c\n\nSummary\n\n| [core\\_state.c](#core_state.c) | |\n|---------------------------------------------------|-------------------------------------------------------------------------|\n| [Description](#Description) | Simple state machines like this one are used in many embedded products. |\n| [Functions](#Functions) | |\n| [core\\_bench\\_state](#core_bench_state) | Benchmark function |\n| [core\\_init\\_state](#core_init_state) | Initialize the input data for the state machine. |\n| [core\\_state\\_transition](#core_state_transition) | Actual state machine. |\n\n### Description\n\nSimple state machines like this one are used in many embedded products.\n\nFor more complex state machines, sometimes a state transition table implementation is used instead, trading speed of direct coding for ease of maintenance.\n\nSince the main goal of using a state machine in CoreMark is to excercise the switch/if behaviour, we are using a small moore machine.",
+    "display_text": "[Generated figure representation]\nFigure ID: a2badfed8aaf6bdc\nDiagram type: state_machine\nSource image: not available\n\nFigure: core state c\nSection: core_state-c\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: vendor, eembc_coremark, docs, html, files, core_state-c.html\nNearby text: # core\\_state.c\n\nSummary\n\n| [core\\_state.c](#core_state.c) | |\n|---------------------------------------------------|-------------------------------------------------------------------------|\n| [Description](#Description) | Simple state machines like this one are used in many embedded products. |\n| [Functions](#Functions) | |\n| [core\\_bench\\_state](#core_bench_state) | Benchmark function |\n| [core\\_init\\_state](#core_init_state) | Initialize the input data for the state machine. |\n| [core\\_state\\_transition](#core_state_transition) | Actual state machine. |\n\n### Description\n\nSimple state machines like this one are used in many embedded products.\n\nFor more complex state machines, sometimes a state transition table implementation is used instead, trading speed of direct coding for ease of maintenance.\n\nSince the main goal of using a state machine in CoreMark is to excercise the switch/if behaviour, we are using a small moore machine.",
+    "structured_payload": {
+      "figure_id": "a2badfed8aaf6bdc",
+      "diagram_type": "state_machine",
+      "caption": null,
+      "image_path": null,
+      "page_number": null,
+      "origin_kind": "docling_picture"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "vendor",
+      "eembc_coremark",
+      "docs",
+      "html",
+      "files",
+      "core_state-c.html"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 282,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "a2badfed8aaf6bdc",
+      "diagram_type": "state_machine",
+      "caption": null,
+      "image_path": null,
+      "page_number": null,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "ca06de8d66689295",
+    "doc_id": "21e8937c1046419b",
+    "source": "docs/raw/opentitan/site/doxygen/header.html",
+    "source_type": "figure",
+    "file_name": "header.html",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "header",
+    "section_path": [
+      "header"
+    ],
+    "heading_level": 0,
+    "text": "Figure: Logo\nSection: header\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, site, doxygen, header.html\nCaption: Logo\nNearby text: | Logo | $projectname $projectnumber $projectbrief | $projectbrief | $searchbox |\n|------------------------|----------------------------------------------|-----------------|--------------|\n| $searchbox | $searchbox | | |",
+    "display_text": "[Generated figure representation]\nFigure ID: 8d0cdbfccbbf2bbd\nDiagram type: generic_figure\nSource image: not available\n\nFigure: Logo\nSection: header\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, site, doxygen, header.html\nCaption: Logo\nNearby text: | Logo | $projectname $projectnumber $projectbrief | $projectbrief | $searchbox |\n|------------------------|----------------------------------------------|-----------------|--------------|\n| $searchbox | $searchbox | | |",
+    "structured_payload": {
+      "figure_id": "8d0cdbfccbbf2bbd",
+      "diagram_type": "generic_figure",
+      "caption": "Logo",
+      "image_path": null,
+      "page_number": null,
+      "origin_kind": "docling_picture"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "site",
+      "doxygen",
+      "header.html"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 99,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "8d0cdbfccbbf2bbd",
+      "diagram_type": "generic_figure",
+      "caption": "Logo",
+      "image_path": null,
+      "page_number": null,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "831f63de9b362853",
+    "doc_id": "9640686ea978ed0e",
+    "source": "docs/raw/pulp_axi/doc/axi_demux.png",
+    "source_type": "figure",
+    "file_name": "axi_demux.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "axi_demux",
+    "section_path": [
+      "axi_demux"
+    ],
+    "heading_level": 0,
+    "text": "Figure: axi demux\nPage: 1\nSection: axi_demux\nDiagram type: register_layout\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_demux.png\nNearby text: slv\\_aw\\_slv\\_aw\\_slv\\_aw slv\\_aw\\_s\n\nchan\\_i selectivalid\\_i ready\\_o\n\nAW\n\nspill\\_\n\nregister\n\n(optional)\n\n白\n\naw\\_id\n\n0q.1\n\n1'b1",
+    "display_text": "[Generated figure representation]\nFigure ID: 3ed071b23289dafa\nDiagram type: register_layout\nSource image: docs/raw/pulp_axi/doc/axi_demux.png\n\nFigure: axi demux\nPage: 1\nSection: axi_demux\nDiagram type: register_layout\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_demux.png\nNearby text: slv\\_aw\\_slv\\_aw\\_slv\\_aw slv\\_aw\\_s\n\nchan\\_i selectivalid\\_i ready\\_o\n\nAW\n\nspill\\_\n\nregister\n\n(optional)\n\n白\n\naw\\_id\n\n0q.1\n\n1'b1",
+    "structured_payload": {
+      "figure_id": "3ed071b23289dafa",
+      "diagram_type": "register_layout",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_demux.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_demux.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 74,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "3ed071b23289dafa",
+      "diagram_type": "register_layout",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_demux.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "43dcb54de2a2008a",
+    "doc_id": "88c1dde63bd3000f",
+    "source": "docs/raw/pulp_axi/doc/axi_lite_mux.png",
+    "source_type": "figure",
+    "file_name": "axi_lite_mux.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "axi_lite_mux",
+    "section_path": [
+      "axi_lite_mux"
+    ],
+    "heading_level": 0,
+    "text": "Figure: axi lite mux\nPage: 1\nSection: axi_lite_mux\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_lite_mux.png",
+    "display_text": "[Generated figure representation]\nFigure ID: 6e55fb26e9923018\nDiagram type: generic_figure\nSource image: docs/raw/pulp_axi/doc/axi_lite_mux.png\n\nFigure: axi lite mux\nPage: 1\nSection: axi_lite_mux\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_lite_mux.png",
+    "structured_payload": {
+      "figure_id": "6e55fb26e9923018",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_lite_mux.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_lite_mux.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 41,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "6e55fb26e9923018",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_lite_mux.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "919a51d085e48387",
+    "doc_id": "c2fc20fdcd439416",
+    "source": "docs/raw/pulp_axi/doc/axi_lite_xbar.png",
+    "source_type": "figure",
+    "file_name": "axi_lite_xbar.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "axi_lite_xbar",
+    "section_path": [
+      "axi_lite_xbar"
+    ],
+    "heading_level": 0,
+    "text": "Figure: axi lite xbar\nPage: 1\nSection: axi_lite_xbar\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_lite_xbar.png\nNearby text: slv\\_port [3]\n\nar\\_addr addr\\_map\n\naw\\_addr addr\\_\n\naddr\\_\n\ndecode decode\n\naxi\\_lite\\_demux axi\\_\n\ndecerr axi\\_lite\\_mux\n\nmst\\_port [3]\n\ndefault\\_mst\\_port[3]\n\nslv\\_port [2]",
+    "display_text": "[Generated figure representation]\nFigure ID: 6e72657c3d482e39\nDiagram type: generic_figure\nSource image: docs/raw/pulp_axi/doc/axi_lite_xbar.png\n\nFigure: axi lite xbar\nPage: 1\nSection: axi_lite_xbar\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_lite_xbar.png\nNearby text: slv\\_port [3]\n\nar\\_addr addr\\_map\n\naw\\_addr addr\\_\n\naddr\\_\n\ndecode decode\n\naxi\\_lite\\_demux axi\\_\n\ndecerr axi\\_lite\\_mux\n\nmst\\_port [3]\n\ndefault\\_mst\\_port[3]\n\nslv\\_port [2]",
+    "structured_payload": {
+      "figure_id": "6e72657c3d482e39",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_lite_xbar.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_lite_xbar.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 88,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "6e72657c3d482e39",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_lite_xbar.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "e8a9a1743797d3f6",
+    "doc_id": "f613b75a6dd5f908",
+    "source": "docs/raw/pulp_axi/doc/axi_mux.png",
+    "source_type": "figure",
+    "file_name": "axi_mux.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "axi_mux",
+    "section_path": [
+      "axi_mux"
+    ],
+    "heading_level": 0,
+    "text": "Figure: axi mux\nPage: 1\nSection: axi_mux\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_mux.png",
+    "display_text": "[Generated figure representation]\nFigure ID: b26800617baea7ec\nDiagram type: generic_figure\nSource image: docs/raw/pulp_axi/doc/axi_mux.png\n\nFigure: axi mux\nPage: 1\nSection: axi_mux\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_mux.png",
+    "structured_payload": {
+      "figure_id": "b26800617baea7ec",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_mux.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_mux.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 37,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "b26800617baea7ec",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_mux.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "8eb3a016d3cfe070",
+    "doc_id": "d8f090e373487115",
+    "source": "docs/raw/pulp_axi/doc/axi_xbar.png",
+    "source_type": "figure",
+    "file_name": "axi_xbar.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "axi_xbar",
+    "section_path": [
+      "axi_xbar"
+    ],
+    "heading_level": 0,
+    "text": "Figure: axi xbar\nPage: 1\nSection: axi_xbar\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_xbar.png\nNearby text: slv\\_port [3]\n\nLar\\_addr addr\\_map\n\naw\\_addr addr\\_\n\naddr\\_\n\ndecode decode\n\naxi demux\n\naxi\\_\n\ndecerr axi\n\nmux mst\\_port [3]\n\ndefault\\_mst\\_port[3]",
+    "display_text": "[Generated figure representation]\nFigure ID: b355742a28614a51\nDiagram type: generic_figure\nSource image: docs/raw/pulp_axi/doc/axi_xbar.png\n\nFigure: axi xbar\nPage: 1\nSection: axi_xbar\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, pulp_axi, doc, axi_xbar.png\nNearby text: slv\\_port [3]\n\nLar\\_addr addr\\_map\n\naw\\_addr addr\\_\n\naddr\\_\n\ndecode decode\n\naxi demux\n\naxi\\_\n\ndecerr axi\n\nmux mst\\_port [3]\n\ndefault\\_mst\\_port[3]",
+    "structured_payload": {
+      "figure_id": "b355742a28614a51",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_xbar.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "pulp_axi",
+      "doc",
+      "axi_xbar.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 78,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "b355742a28614a51",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/pulp_axi/doc/axi_xbar.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "a87aa322ccae85b0",
+    "doc_id": "eb3ac5fea3e2b7db",
+    "source": "docs/raw/opentitan/doc/opentitan-logo.png",
+    "source_type": "figure",
+    "file_name": "opentitan-logo.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "opentitan-logo",
+    "section_path": [
+      "opentitan-logo"
+    ],
+    "heading_level": 0,
+    "text": "Figure: opentitan logo\nPage: 1\nSection: opentitan-logo\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, opentitan-logo.png",
+    "display_text": "[Generated figure representation]\nFigure ID: 1e2ff957f3b50963\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/doc/opentitan-logo.png\n\nFigure: opentitan logo\nPage: 1\nSection: opentitan-logo\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, opentitan-logo.png",
+    "structured_payload": {
+      "figure_id": "1e2ff957f3b50963",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/opentitan-logo.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "opentitan-logo.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 42,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "1e2ff957f3b50963",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/opentitan-logo.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "87cdb73756949e36",
+    "doc_id": "1e6933f8f0ea1c4a",
+    "source": "docs/raw/opentitan/util/dvsim/doc/architecture.png",
+    "source_type": "figure",
+    "file_name": "architecture.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "architecture",
+    "section_path": [
+      "architecture"
+    ],
+    "heading_level": 0,
+    "text": "Figure: architecture\nPage: 1\nSection: architecture\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: raw, opentitan, util, dvsim, doc, architecture.png\nNearby text: Launcher\n\nScheduler\n\nTimer",
+    "display_text": "[Generated figure representation]\nFigure ID: 90862f7343853390\nDiagram type: block_diagram\nSource image: docs/raw/opentitan/util/dvsim/doc/architecture.png\n\nFigure: architecture\nPage: 1\nSection: architecture\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: raw, opentitan, util, dvsim, doc, architecture.png\nNearby text: Launcher\n\nScheduler\n\nTimer",
+    "structured_payload": {
+      "figure_id": "90862f7343853390",
+      "diagram_type": "block_diagram",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/util/dvsim/doc/architecture.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "util",
+      "dvsim",
+      "doc",
+      "architecture.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 52,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "90862f7343853390",
+      "diagram_type": "block_diagram",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/util/dvsim/doc/architecture.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "bdf2be761f4f73c5",
+    "doc_id": "969c3acc3d44be00",
+    "source": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/balance_O0_joined.png",
+    "source_type": "figure",
+    "file_name": "balance_O0_joined.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "balance_O0_joined",
+    "section_path": [
+      "balance_O0_joined"
+    ],
+    "heading_level": 0,
+    "text": "Figure: balance O0 joined\nPage: 1\nSection: balance_O0_joined\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: opentitan, sw, vendor, eembc_coremark, docs, balance_o0_joined.png",
+    "display_text": "[Generated figure representation]\nFigure ID: 503c3705a473caf5\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/sw/vendor/eembc_coremark/docs/balance_O0_joined.png\n\nFigure: balance O0 joined\nPage: 1\nSection: balance_O0_joined\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: opentitan, sw, vendor, eembc_coremark, docs, balance_o0_joined.png",
+    "structured_payload": {
+      "figure_id": "503c3705a473caf5",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/balance_O0_joined.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "opentitan",
+      "sw",
+      "vendor",
+      "eembc_coremark",
+      "docs",
+      "balance_o0_joined.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 49,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "503c3705a473caf5",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/balance_O0_joined.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "3bcf93b1feb57a64",
+    "doc_id": "240dc2ccca671e26",
+    "source": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/coremark_profile_o0_joined.png",
+    "source_type": "figure",
+    "file_name": "coremark_profile_o0_joined.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "coremark_profile_o0_joined",
+    "section_path": [
+      "coremark_profile_o0_joined"
+    ],
+    "heading_level": 0,
+    "text": "Figure: coremark profile o0 joined\nPage: 1\nSection: coremark_profile_o0_joined\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: opentitan, sw, vendor, eembc_coremark, docs, coremark_profile_o0_joined.png\nNearby text: Applications Places System\n\nFile\n\nView\n\nSettings\n\nHelp\n\nSearch:\n\nSelf\n\nSource File\n\n29.77core\\_matrix.c\n\n29.03core\\_list\\_join.c",
+    "display_text": "[Generated figure representation]\nFigure ID: 70b0504c4316c103\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/sw/vendor/eembc_coremark/docs/coremark_profile_o0_joined.png\n\nFigure: coremark profile o0 joined\nPage: 1\nSection: coremark_profile_o0_joined\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: opentitan, sw, vendor, eembc_coremark, docs, coremark_profile_o0_joined.png\nNearby text: Applications Places System\n\nFile\n\nView\n\nSettings\n\nHelp\n\nSearch:\n\nSelf\n\nSource File\n\n29.77core\\_matrix.c\n\n29.03core\\_list\\_join.c",
+    "structured_payload": {
+      "figure_id": "70b0504c4316c103",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/coremark_profile_o0_joined.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "opentitan",
+      "sw",
+      "vendor",
+      "eembc_coremark",
+      "docs",
+      "coremark_profile_o0_joined.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 91,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "70b0504c4316c103",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/coremark_profile_o0_joined.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "bae49b7b65373f08",
+    "doc_id": "51440a0ba5da3b6f",
+    "source": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/html/files/docs/core_state.png",
+    "source_type": "figure",
+    "file_name": "core_state.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "core_state",
+    "section_path": [
+      "core_state"
+    ],
+    "heading_level": 0,
+    "text": "Figure: core state\nPage: 1\nSection: core_state\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: eembc_coremark, docs, html, files, docs, core_state.png\nNearby text: digit\n\nINT\n\nsepatator\n\nVALD\n\ndot digit\n\nFLOAT\n\n/separator\n\nOther\n\nOther separator\n\nSTART",
+    "display_text": "[Generated figure representation]\nFigure ID: 7974bd70bdd1fa9f\nDiagram type: state_machine\nSource image: docs/raw/opentitan/sw/vendor/eembc_coremark/docs/html/files/docs/core_state.png\n\nFigure: core state\nPage: 1\nSection: core_state\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: eembc_coremark, docs, html, files, docs, core_state.png\nNearby text: digit\n\nINT\n\nsepatator\n\nVALD\n\ndot digit\n\nFLOAT\n\n/separator\n\nOther\n\nOther separator\n\nSTART",
+    "structured_payload": {
+      "figure_id": "7974bd70bdd1fa9f",
+      "diagram_type": "state_machine",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/html/files/docs/core_state.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "eembc_coremark",
+      "docs",
+      "html",
+      "files",
+      "docs",
+      "core_state.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 68,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "7974bd70bdd1fa9f",
+      "diagram_type": "state_machine",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/vendor/eembc_coremark/docs/html/files/docs/core_state.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "6ad92e5332f2fd4f",
+    "doc_id": "268b0d38400af390",
+    "source": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/fi_sim_cw340_setup.png",
+    "source_type": "figure",
+    "file_name": "fi_sim_cw340_setup.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "fi_sim_cw340_setup",
+    "section_path": [
+      "fi_sim_cw340_setup"
+    ],
+    "heading_level": 0,
+    "text": "Figure: fi sim cw340 setup\nPage: 1\nSection: fi_sim_cw340_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, tests, penetrationtests, doc, fi_sim_cw340_setup.png",
+    "display_text": "[Generated figure representation]\nFigure ID: 2166a63bb6b80a7c\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/sw/device/tests/penetrationtests/doc/fi_sim_cw340_setup.png\n\nFigure: fi sim cw340 setup\nPage: 1\nSection: fi_sim_cw340_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, tests, penetrationtests, doc, fi_sim_cw340_setup.png",
+    "structured_payload": {
+      "figure_id": "2166a63bb6b80a7c",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/fi_sim_cw340_setup.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "sw",
+      "device",
+      "tests",
+      "penetrationtests",
+      "doc",
+      "fi_sim_cw340_setup.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 49,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "2166a63bb6b80a7c",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/fi_sim_cw340_setup.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "458f73e175c0da3e",
+    "doc_id": "19377d7257b4b531",
+    "source": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/pentest_setup.png",
+    "source_type": "figure",
+    "file_name": "pentest_setup.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "pentest_setup",
+    "section_path": [
+      "pentest_setup"
+    ],
+    "heading_level": 0,
+    "text": "Figure: pentest setup\nPage: 1\nSection: pentest_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, tests, penetrationtests, doc, pentest_setup.png\nNearby text: Pentest Framework\n\nResponse\n\nConfiguration\n\nTrigger SCA/ FI Channel\n\n## ot-sca Side-Channel &amp; Fl Evaluation Framework\n\nResponse\n\n## Configuration",
+    "display_text": "[Generated figure representation]\nFigure ID: d5f0cfb3856502a4\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/sw/device/tests/penetrationtests/doc/pentest_setup.png\n\nFigure: pentest setup\nPage: 1\nSection: pentest_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, tests, penetrationtests, doc, pentest_setup.png\nNearby text: Pentest Framework\n\nResponse\n\nConfiguration\n\nTrigger SCA/ FI Channel\n\n## ot-sca Side-Channel &amp; Fl Evaluation Framework\n\nResponse\n\n## Configuration",
+    "structured_payload": {
+      "figure_id": "d5f0cfb3856502a4",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/pentest_setup.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "sw",
+      "device",
+      "tests",
+      "penetrationtests",
+      "doc",
+      "pentest_setup.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 86,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "d5f0cfb3856502a4",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/device/tests/penetrationtests/doc/pentest_setup.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "d1e9eeaa47fb99e5",
+    "doc_id": "3b41e048e848c52f",
+    "source": "docs/raw/opentitan/sw/device/silicon_creator/rom/doc/CW310_setup.png",
+    "source_type": "figure",
+    "file_name": "CW310_setup.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "CW310_setup",
+    "section_path": [
+      "CW310_setup"
+    ],
+    "heading_level": 0,
+    "text": "Figure: CW310 setup\nPage: 1\nSection: CW310_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, silicon_creator, rom, doc, cw310_setup.png\nNearby text: ChipWhispererCW310\n\nSVBrrunlator ulator\n\nJ11\n\n20490\n\nUSB-CPower\n\nBergen\n\nBoard\n\nJ8\n\nJ13\n\nJ9",
+    "display_text": "[Generated figure representation]\nFigure ID: c7cf6573f3436ea1\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/sw/device/silicon_creator/rom/doc/CW310_setup.png\n\nFigure: CW310 setup\nPage: 1\nSection: CW310_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: sw, device, silicon_creator, rom, doc, cw310_setup.png\nNearby text: ChipWhispererCW310\n\nSVBrrunlator ulator\n\nJ11\n\n20490\n\nUSB-CPower\n\nBergen\n\nBoard\n\nJ8\n\nJ13\n\nJ9",
+    "structured_payload": {
+      "figure_id": "c7cf6573f3436ea1",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/device/silicon_creator/rom/doc/CW310_setup.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "sw",
+      "device",
+      "silicon_creator",
+      "rom",
+      "doc",
+      "cw310_setup.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 69,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "c7cf6573f3436ea1",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/sw/device/silicon_creator/rom/doc/CW310_setup.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "c2fb3062b9a90b02",
+    "doc_id": "dc39d4561ca7b818",
+    "source": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/vendor/google_riscv-dv/docs/source/trace_csv.png",
+    "source_type": "figure",
+    "file_name": "trace_csv.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "trace_csv",
+    "section_path": [
+      "trace_csv"
+    ],
+    "heading_level": 0,
+    "text": "Figure: trace csv\nPage: 1\nSection: trace_csv\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: lowrisc_ibex, vendor, google_riscv-dv, docs, source, trace_csv.png",
+    "display_text": "[Generated figure representation]\nFigure ID: bc6e91340af54571\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/hw/vendor/lowrisc_ibex/vendor/google_riscv-dv/docs/source/trace_csv.png\n\nFigure: trace csv\nPage: 1\nSection: trace_csv\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: lowrisc_ibex, vendor, google_riscv-dv, docs, source, trace_csv.png",
+    "structured_payload": {
+      "figure_id": "bc6e91340af54571",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/vendor/google_riscv-dv/docs/source/trace_csv.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "lowrisc_ibex",
+      "vendor",
+      "google_riscv-dv",
+      "docs",
+      "source",
+      "trace_csv.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 45,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "bc6e91340af54571",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/vendor/google_riscv-dv/docs/source/trace_csv.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "f47c77eb3d1d9820",
+    "doc_id": "d338dca2e3461f7f",
+    "source": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/doc/03_reference/images/dv-flow.png",
+    "source_type": "figure",
+    "file_name": "dv-flow.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "ibex"
+    ],
+    "section_title": "dv-flow",
+    "section_path": [
+      "dv-flow"
+    ],
+    "heading_level": 0,
+    "text": "Figure: dv flow\nPage: 1\nSection: dv-flow\nDiagram type: flowchart\nComponent scope: ibex\nSource scope: vendor, lowrisc_ibex, doc, 03_reference, images, dv-flow.png\nNearby text: make gen\n\nRandom instruction\n\ngenerator\n\nAssembly programs\n\nmake gcc\\_compile\n\nGCC\n\nTest compile\n\nbinary make iss\\_sim\n\nISS\n\nsimulation",
+    "display_text": "[Generated figure representation]\nFigure ID: bd027a2e85396be6\nDiagram type: flowchart\nSource image: docs/raw/opentitan/hw/vendor/lowrisc_ibex/doc/03_reference/images/dv-flow.png\n\nFigure: dv flow\nPage: 1\nSection: dv-flow\nDiagram type: flowchart\nComponent scope: ibex\nSource scope: vendor, lowrisc_ibex, doc, 03_reference, images, dv-flow.png\nNearby text: make gen\n\nRandom instruction\n\ngenerator\n\nAssembly programs\n\nmake gcc\\_compile\n\nGCC\n\nTest compile\n\nbinary make iss\\_sim\n\nISS\n\nsimulation",
+    "structured_payload": {
+      "figure_id": "bd027a2e85396be6",
+      "diagram_type": "flowchart",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/doc/03_reference/images/dv-flow.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "vendor",
+      "lowrisc_ibex",
+      "doc",
+      "03_reference",
+      "images",
+      "dv-flow.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 78,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "bd027a2e85396be6",
+      "diagram_type": "flowchart",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/vendor/lowrisc_ibex/doc/03_reference/images/dv-flow.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "8bab0997d7bbedf7",
+    "doc_id": "41c79144f240269f",
+    "source": "docs/raw/opentitan/hw/top_earlgrey/doc/earlgrey.png",
+    "source_type": "figure",
+    "file_name": "earlgrey.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "earlgrey",
+    "section_path": [
+      "earlgrey"
+    ],
+    "heading_level": 0,
+    "text": "Figure: earlgrey\nPage: 1\nSection: earlgrey\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, hw, top_earlgrey, doc, earlgrey.png",
+    "display_text": "[Generated figure representation]\nFigure ID: 003503cf921c1285\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/hw/top_earlgrey/doc/earlgrey.png\n\nFigure: earlgrey\nPage: 1\nSection: earlgrey\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, hw, top_earlgrey, doc, earlgrey.png",
+    "structured_payload": {
+      "figure_id": "003503cf921c1285",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/top_earlgrey/doc/earlgrey.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "hw",
+      "top_earlgrey",
+      "doc",
+      "earlgrey.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 41,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "003503cf921c1285",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/top_earlgrey/doc/earlgrey.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "cf68bc6945739925",
+    "doc_id": "adc8e9e55b632624",
+    "source": "docs/raw/opentitan/hw/top_earlgrey/ip/ast/doc/top_diagram.png",
+    "source_type": "figure",
+    "file_name": "top_diagram.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "top_diagram",
+    "section_path": [
+      "top_diagram"
+    ],
+    "heading_level": 0,
+    "text": "Figure: top diagram\nPage: 1\nSection: top_diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: hw, top_earlgrey, ip, ast, doc, top_diagram.png\nNearby text: top\\_earlgrey\\_asic",
+    "display_text": "[Generated figure representation]\nFigure ID: ef3b2eb30f91f5d2\nDiagram type: block_diagram\nSource image: docs/raw/opentitan/hw/top_earlgrey/ip/ast/doc/top_diagram.png\n\nFigure: top diagram\nPage: 1\nSection: top_diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: hw, top_earlgrey, ip, ast, doc, top_diagram.png\nNearby text: top\\_earlgrey\\_asic",
+    "structured_payload": {
+      "figure_id": "ef3b2eb30f91f5d2",
+      "diagram_type": "block_diagram",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/top_earlgrey/ip/ast/doc/top_diagram.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "hw",
+      "top_earlgrey",
+      "ip",
+      "ast",
+      "doc",
+      "top_diagram.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 49,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "ef3b2eb30f91f5d2",
+      "diagram_type": "block_diagram",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/top_earlgrey/ip/ast/doc/top_diagram.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "babfe3363a8a0b8c",
+    "doc_id": "3dce450c583cf489",
+    "source": "docs/raw/opentitan/hw/top_darjeeling/ip/ast/doc/top_diagram.png",
+    "source_type": "figure",
+    "file_name": "top_diagram.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "top_diagram",
+    "section_path": [
+      "top_diagram"
+    ],
+    "heading_level": 0,
+    "text": "Figure: top diagram\nPage: 1\nSection: top_diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: hw, top_darjeeling, ip, ast, doc, top_diagram.png\nNearby text: top\\_earlgrey\\_asic",
+    "display_text": "[Generated figure representation]\nFigure ID: 89a2054af56aa39b\nDiagram type: block_diagram\nSource image: docs/raw/opentitan/hw/top_darjeeling/ip/ast/doc/top_diagram.png\n\nFigure: top diagram\nPage: 1\nSection: top_diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: hw, top_darjeeling, ip, ast, doc, top_diagram.png\nNearby text: top\\_earlgrey\\_asic",
+    "structured_payload": {
+      "figure_id": "89a2054af56aa39b",
+      "diagram_type": "block_diagram",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/top_darjeeling/ip/ast/doc/top_diagram.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "hw",
+      "top_darjeeling",
+      "ip",
+      "ast",
+      "doc",
+      "top_diagram.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 50,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "89a2054af56aa39b",
+      "diagram_type": "block_diagram",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/hw/top_darjeeling/ip/ast/doc/top_diagram.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "7af4b8e23aa9abe9",
+    "doc_id": "5d59806c69cf9eef",
+    "source": "docs/raw/opentitan/doc/getting_started/hyperdebug_setup.png",
+    "source_type": "figure",
+    "file_name": "hyperdebug_setup.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "hyperdebug_setup",
+    "section_path": [
+      "hyperdebug_setup"
+    ],
+    "heading_level": 0,
+    "text": "Figure: hyperdebug setup\nPage: 1\nSection: hyperdebug_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, getting_started, hyperdebug_setup.png\nNearby text: ST-Link\n\nSerial console:\n\n/dev/ttyACMO\n\nNO\n\nNUCLEO\n\nR\n\nRed and blue indicatesDFUmode\n\nGND\n\nJSB\\_C\n\nACHGR",
+    "display_text": "[Generated figure representation]\nFigure ID: bf75c3aadad91ce2\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/doc/getting_started/hyperdebug_setup.png\n\nFigure: hyperdebug setup\nPage: 1\nSection: hyperdebug_setup\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, getting_started, hyperdebug_setup.png\nNearby text: ST-Link\n\nSerial console:\n\n/dev/ttyACMO\n\nNO\n\nNUCLEO\n\nR\n\nRed and blue indicatesDFUmode\n\nGND\n\nJSB\\_C\n\nACHGR",
+    "structured_payload": {
+      "figure_id": "bf75c3aadad91ce2",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/getting_started/hyperdebug_setup.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "getting_started",
+      "hyperdebug_setup.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 78,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "bf75c3aadad91ce2",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/getting_started/hyperdebug_setup.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "5d47590e88e5cfe7",
+    "doc_id": "df3d1d7b518f859a",
+    "source": "docs/raw/opentitan/doc/images/otboot.jpg",
+    "source_type": "figure",
+    "file_name": "otboot.jpg",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "otboot",
+    "section_path": [
+      "otboot"
+    ],
+    "heading_level": 0,
+    "text": "Figure: otboot\nPage: 1\nSection: otboot\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otboot.jpg\nNearby text: A22323\n\n华opentitan oHertitan\n\nDOOT SUCCEiSTul!\n\n828222E",
+    "display_text": "[Generated figure representation]\nFigure ID: 5b88db5f29f99da8\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/doc/images/otboot.jpg\n\nFigure: otboot\nPage: 1\nSection: otboot\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otboot.jpg\nNearby text: A22323\n\n华opentitan oHertitan\n\nDOOT SUCCEiSTul!\n\n828222E",
+    "structured_payload": {
+      "figure_id": "5b88db5f29f99da8",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/images/otboot.jpg",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "images",
+      "otboot.jpg"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 56,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "5b88db5f29f99da8",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/images/otboot.jpg",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "e90fe9bd390bb08c",
+    "doc_id": "5c33dbfbbb9a4624",
+    "source": "docs/raw/opentitan/doc/images/otbot.png",
+    "source_type": "figure",
+    "file_name": "otbot.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "otbot",
+    "section_path": [
+      "otbot"
+    ],
+    "heading_level": 0,
+    "text": "Figure: otbot\nPage: 1\nSection: otbot\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otbot.png\nNearby text: 4",
+    "display_text": "[Generated figure representation]\nFigure ID: d47fe034b28d2504\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/doc/images/otbot.png\n\nFigure: otbot\nPage: 1\nSection: otbot\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otbot.png\nNearby text: 4",
+    "structured_payload": {
+      "figure_id": "d47fe034b28d2504",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/images/otbot.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "images",
+      "otbot.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 41,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "d47fe034b28d2504",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/images/otbot.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "04973785024c0f7a",
+    "doc_id": "cf5f16db0ded6c95",
+    "source": "docs/raw/opentitan/doc/images/otlogo.png",
+    "source_type": "figure",
+    "file_name": "otlogo.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "otlogo",
+    "section_path": [
+      "otlogo"
+    ],
+    "heading_level": 0,
+    "text": "Figure: otlogo\nPage: 1\nSection: otlogo\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otlogo.png",
+    "display_text": "[Generated figure representation]\nFigure ID: ab1e5dbfcd06260b\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/doc/images/otlogo.png\n\nFigure: otlogo\nPage: 1\nSection: otlogo\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, otlogo.png",
+    "structured_payload": {
+      "figure_id": "ab1e5dbfcd06260b",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/images/otlogo.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "images",
+      "otlogo.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 38,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "ab1e5dbfcd06260b",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/images/otlogo.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "6809d7928dc72bce",
+    "doc_id": "8dca28928af3d68c",
+    "source": "docs/raw/opentitan/doc/images/ottop.png",
+    "source_type": "figure",
+    "file_name": "ottop.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "ottop",
+    "section_path": [
+      "ottop"
+    ],
+    "heading_level": 0,
+    "text": "Figure: ottop\nPage: 1\nSection: ottop\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, ottop.png\nNearby text: 中",
+    "display_text": "[Generated figure representation]\nFigure ID: 9d60c457457873a5\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/doc/images/ottop.png\n\nFigure: ottop\nPage: 1\nSection: ottop\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, opentitan, doc, images, ottop.png\nNearby text: 中",
+    "structured_payload": {
+      "figure_id": "9d60c457457873a5",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/images/ottop.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "opentitan",
+      "doc",
+      "images",
+      "ottop.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 41,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "9d60c457457873a5",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/images/ottop.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "073b4ba68ab1acc0",
+    "doc_id": "7f9e9ca8247f5ff3",
+    "source": "docs/raw/opentitan/doc/security/cryptolib/drbg_mechanism.png",
+    "source_type": "figure",
+    "file_name": "drbg_mechanism.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "drbg_mechanism",
+    "section_path": [
+      "drbg_mechanism"
+    ],
+    "heading_level": 0,
+    "text": "Figure: drbg mechanism\nPage: 1\nSection: drbg_mechanism\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: raw, opentitan, doc, security, cryptolib, drbg_mechanism.png\nNearby text: Personalization String\n\nNonce\n\nInstantiate\n\nFunction\n\n士一\n\nReseed\n\nFunction\n\nInternal State\n\nError\n\nState",
+    "display_text": "[Generated figure representation]\nFigure ID: cc5cc28bb76fa0a9\nDiagram type: state_machine\nSource image: docs/raw/opentitan/doc/security/cryptolib/drbg_mechanism.png\n\nFigure: drbg mechanism\nPage: 1\nSection: drbg_mechanism\nDiagram type: state_machine\nComponent scope: unknown\nSource scope: raw, opentitan, doc, security, cryptolib, drbg_mechanism.png\nNearby text: Personalization String\n\nNonce\n\nInstantiate\n\nFunction\n\n士一\n\nReseed\n\nFunction\n\nInternal State\n\nError\n\nState",
+    "structured_payload": {
+      "figure_id": "cc5cc28bb76fa0a9",
+      "diagram_type": "state_machine",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/security/cryptolib/drbg_mechanism.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "doc",
+      "security",
+      "cryptolib",
+      "drbg_mechanism.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 75,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "cc5cc28bb76fa0a9",
+      "diagram_type": "state_machine",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/security/cryptolib/drbg_mechanism.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "3cb82c189b7f239f",
+    "doc_id": "f8f3f4db8cf18c2f",
+    "source": "docs/raw/opentitan/doc/security/cryptolib/nist_sec_strength_recommendations.png",
+    "source_type": "figure",
+    "file_name": "nist_sec_strength_recommendations.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "nist_sec_strength_recommendations",
+    "section_path": [
+      "nist_sec_strength_recommendations"
+    ],
+    "heading_level": 0,
+    "text": "Figure: nist sec strength recommendations\nPage: 1\nSection: nist_sec_strength_recommendations\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, doc, security, cryptolib, nist_sec_strength_recommendations.png\nNearby text: Table 4: Security strength n time frames\n\n| Security Strength | Security Strength | Through 2030 | 2031 and Beyond |\n|---------------------|--------------------------------------------------------------------------|----------------|-------------------|\n| <112 | Applying protection | Disallowed | Disallowed |\n| <112 | Processing | Legacy use | Legacy use |\n| 112 | Applying protection | Acceptable | Disallowed |\n| 112 | Processing | Acceptable | Legacy I use |\n| 128 | Applying protection and processing information that is already protected | Acceptable | Acceptable |\n| 192 | Applying protection and processing information that is already protected | Acceptable | Acceptable |\n| 256 | Applying protection and processing information that is already protected | Acceptable | Acceptable |",
+    "display_text": "[Generated figure representation]\nFigure ID: 9532eb7f9d8dcd51\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/doc/security/cryptolib/nist_sec_strength_recommendations.png\n\nFigure: nist sec strength recommendations\nPage: 1\nSection: nist_sec_strength_recommendations\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, doc, security, cryptolib, nist_sec_strength_recommendations.png\nNearby text: Table 4: Security strength n time frames\n\n| Security Strength | Security Strength | Through 2030 | 2031 and Beyond |\n|---------------------|--------------------------------------------------------------------------|----------------|-------------------|\n| <112 | Applying protection | Disallowed | Disallowed |\n| <112 | Processing | Legacy use | Legacy use |\n| 112 | Applying protection | Acceptable | Disallowed |\n| 112 | Processing | Acceptable | Legacy I use |\n| 128 | Applying protection and processing information that is already protected | Acceptable | Acceptable |\n| 192 | Applying protection and processing information that is already protected | Acceptable | Acceptable |\n| 256 | Applying protection and processing information that is already protected | Acceptable | Acceptable |",
+    "structured_payload": {
+      "figure_id": "9532eb7f9d8dcd51",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/security/cryptolib/nist_sec_strength_recommendations.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "doc",
+      "security",
+      "cryptolib",
+      "nist_sec_strength_recommendations.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 261,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "9532eb7f9d8dcd51",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/security/cryptolib/nist_sec_strength_recommendations.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "81b1f4dc538e2cfc",
+    "doc_id": "93a1e139a042f520",
+    "source": "docs/raw/opentitan/doc/getting_started/install_vivado/features.png",
+    "source_type": "figure",
+    "file_name": "features.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "features",
+    "section_path": [
+      "features"
+    ],
+    "heading_level": 0,
+    "text": "Figure: features\nPage: 1\nSection: features\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, doc, getting_started, install_vivado, features.png\nNearby text: ## Xilinx Unified 2020.2 Installer - Vivado HL Design Edition\n\n## Vivado HL Design Edition\n\nCustomize your installation by (de)selecting items in the tree below. Moving cursor over selections below provide additional information.\n\n口\n\nVivado HL Design Edition includes the full complement of Vivado Design Suite tools for design, including C-based design with Vitis High-Level Synthesis, implementation, verification and device programming. Complete device support, cable drivers and Documentation Navigator are included. Users can optionally add \"Xilinx Add-On for MATLAB &amp; Simulink\" that includes both Model Composer and System Generator.\n\n- [x] Design Tools\n\n- [x] Vivado Design Suite\n\n- [ ] Add-OnforMATLABandSimulink\n\n- [x] DocNav",
+    "display_text": "[Generated figure representation]\nFigure ID: a867281f8b5fe8fe\nDiagram type: generic_figure\nSource image: docs/raw/opentitan/doc/getting_started/install_vivado/features.png\n\nFigure: features\nPage: 1\nSection: features\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: raw, opentitan, doc, getting_started, install_vivado, features.png\nNearby text: ## Xilinx Unified 2020.2 Installer - Vivado HL Design Edition\n\n## Vivado HL Design Edition\n\nCustomize your installation by (de)selecting items in the tree below. Moving cursor over selections below provide additional information.\n\n口\n\nVivado HL Design Edition includes the full complement of Vivado Design Suite tools for design, including C-based design with Vitis High-Level Synthesis, implementation, verification and device programming. Complete device support, cable drivers and Documentation Navigator are included. Users can optionally add \"Xilinx Add-On for MATLAB &amp; Simulink\" that includes both Model Composer and System Generator.\n\n- [x] Design Tools\n\n- [x] Vivado Design Suite\n\n- [ ] Add-OnforMATLABandSimulink\n\n- [x] DocNav",
+    "structured_payload": {
+      "figure_id": "a867281f8b5fe8fe",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/getting_started/install_vivado/features.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "raw",
+      "opentitan",
+      "doc",
+      "getting_started",
+      "install_vivado",
+      "features.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 233,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "a867281f8b5fe8fe",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/opentitan/doc/getting_started/install_vivado/features.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "3fc4cd4044d48924",
+    "doc_id": "f0d02c7bb64ee0e0",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/Back_to_Back_Memory_Transaction.png",
+    "source_type": "figure",
+    "file_name": "Back_to_Back_Memory_Transaction.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "Back_to_Back_Memory_Transaction",
+    "section_path": [
+      "Back_to_Back_Memory_Transaction"
+    ],
+    "heading_level": 0,
+    "text": "Figure: Back to Back Memory Transaction\nPage: 1\nSection: Back_to_Back_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, back_to_back_memory_transaction.png\nNearby text: - clk data addr 0 data\\_V wdata 0 data a req. data\\_gnt\\_ data rvalid data rdata data we data be (\n\nAddr1\n\nAddr2\n\nWDatal\n\nWdata2\n\nRData1\n\nRData2\n\nWE1\n\nWE2\n\nBE1",
+    "display_text": "[Generated figure representation]\nFigure ID: 0b0bf9adeaf0b4e0\nDiagram type: generic_figure\nSource image: docs/raw/openhw_cv32e40p/docs/images/Back_to_Back_Memory_Transaction.png\n\nFigure: Back to Back Memory Transaction\nPage: 1\nSection: Back_to_Back_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, back_to_back_memory_transaction.png\nNearby text: - clk data addr 0 data\\_V wdata 0 data a req. data\\_gnt\\_ data rvalid data rdata data we data be (\n\nAddr1\n\nAddr2\n\nWDatal\n\nWdata2\n\nRData1\n\nRData2\n\nWE1\n\nWE2\n\nBE1",
+    "structured_payload": {
+      "figure_id": "0b0bf9adeaf0b4e0",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/Back_to_Back_Memory_Transaction.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "back_to_back_memory_transaction.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 102,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "0b0bf9adeaf0b4e0",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/Back_to_Back_Memory_Transaction.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "c2665f3110b28fdd",
+    "doc_id": "75106f6ccf03ddb9",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/Basic_Memory_Transaction.png",
+    "source_type": "figure",
+    "file_name": "Basic_Memory_Transaction.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "Basic_Memory_Transaction",
+    "section_path": [
+      "Basic_Memory_Transaction"
+    ],
+    "heading_level": 0,
+    "text": "Figure: Basic Memory Transaction\nPage: 1\nSection: Basic_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, basic_memory_transaction.png\nNearby text: clk\n\ndata\\_addr\\_\n\nAddress\n\ndata\\_! wdata\n\nWData\n\ndata req. O\n\ndata gnt\n\ndata\\_rvalid\n\ndata a rdata\n\nRData",
+    "display_text": "[Generated figure representation]\nFigure ID: 873ccc8325a1285d\nDiagram type: generic_figure\nSource image: docs/raw/openhw_cv32e40p/docs/images/Basic_Memory_Transaction.png\n\nFigure: Basic Memory Transaction\nPage: 1\nSection: Basic_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, basic_memory_transaction.png\nNearby text: clk\n\ndata\\_addr\\_\n\nAddress\n\ndata\\_! wdata\n\nWData\n\ndata req. O\n\ndata gnt\n\ndata\\_rvalid\n\ndata a rdata\n\nRData",
+    "structured_payload": {
+      "figure_id": "873ccc8325a1285d",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/Basic_Memory_Transaction.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "basic_memory_transaction.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 84,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "873ccc8325a1285d",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/Basic_Memory_Transaction.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "46a57ffb9de1148d",
+    "doc_id": "d6455887baa4316c",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Block_Diagram.png",
+    "source_type": "figure",
+    "file_name": "CV32E40P_Block_Diagram.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "CV32E40P_Block_Diagram",
+    "section_path": [
+      "CV32E40P_Block_Diagram"
+    ],
+    "heading_level": 0,
+    "text": "Figure: CV32E40P Block Diagram\nPage: 1\nSection: CV32E40P_Block_Diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, cv32e40p_block_diagram.png",
+    "display_text": "[Generated figure representation]\nFigure ID: 1cb959edaed48819\nDiagram type: block_diagram\nSource image: docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Block_Diagram.png\n\nFigure: CV32E40P Block Diagram\nPage: 1\nSection: CV32E40P_Block_Diagram\nDiagram type: block_diagram\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, cv32e40p_block_diagram.png",
+    "structured_payload": {
+      "figure_id": "1cb959edaed48819",
+      "diagram_type": "block_diagram",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Block_Diagram.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "cv32e40p_block_diagram.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 52,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "1cb959edaed48819",
+      "diagram_type": "block_diagram",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Block_Diagram.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "1ee7d8e170a89a1d",
+    "doc_id": "64aec49fec44e14b",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Pipeline.png",
+    "source_type": "figure",
+    "file_name": "CV32E40P_Pipeline.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "CV32E40P_Pipeline",
+    "section_path": [
+      "CV32E40P_Pipeline"
+    ],
+    "heading_level": 0,
+    "text": "Figure: CV32E40P Pipeline\nPage: 1\nSection: CV32E40P_Pipeline\nDiagram type: flowchart\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, cv32e40p_pipeline.png\nNearby text: Instruction Interface rvalid\n\naddr\n\n+\n\nPrefetch\n\nBuffer valid\n\nif\\_ready if\\_valid\n\nIF\n\nID\n\nC\n\nE",
+    "display_text": "[Generated figure representation]\nFigure ID: cc283e599a707f15\nDiagram type: flowchart\nSource image: docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Pipeline.png\n\nFigure: CV32E40P Pipeline\nPage: 1\nSection: CV32E40P_Pipeline\nDiagram type: flowchart\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, cv32e40p_pipeline.png\nNearby text: Instruction Interface rvalid\n\naddr\n\n+\n\nPrefetch\n\nBuffer valid\n\nif\\_ready if\\_valid\n\nIF\n\nID\n\nC\n\nE",
+    "structured_payload": {
+      "figure_id": "cc283e599a707f15",
+      "diagram_type": "flowchart",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Pipeline.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "cv32e40p_pipeline.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 75,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "cc283e599a707f15",
+      "diagram_type": "flowchart",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/CV32E40P_Pipeline.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "65144ef2e02bb75d",
+    "doc_id": "675c6db232054176",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/Events_PCCR_PCMR_PCER.png",
+    "source_type": "figure",
+    "file_name": "Events_PCCR_PCMR_PCER.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "Events_PCCR_PCMR_PCER",
+    "section_path": [
+      "Events_PCCR_PCMR_PCER"
+    ],
+    "heading_level": 0,
+    "text": "Figure: Events PCCR PCMR PCER\nPage: 1\nSection: Events_PCCR_PCMR_PCER\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, events_pccr_pcmr_pcer.png\nNearby text: 31\n\n## Event Sources\n\nPCER\n\nPCMR[0]\n\n+\n\nPCCR",
+    "display_text": "[Generated figure representation]\nFigure ID: d77cf49f7707f337\nDiagram type: generic_figure\nSource image: docs/raw/openhw_cv32e40p/docs/images/Events_PCCR_PCMR_PCER.png\n\nFigure: Events PCCR PCMR PCER\nPage: 1\nSection: Events_PCCR_PCMR_PCER\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, events_pccr_pcmr_pcer.png\nNearby text: 31\n\n## Event Sources\n\nPCER\n\nPCMR[0]\n\n+\n\nPCCR",
+    "structured_payload": {
+      "figure_id": "d77cf49f7707f337",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/Events_PCCR_PCMR_PCER.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "events_pccr_pcmr_pcer.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 66,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "d77cf49f7707f337",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/Events_PCCR_PCMR_PCER.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "0a4fa13977a7b9dd",
+    "doc_id": "1838c36291c1e581",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/ImperasDV_diagram_May_2023-reduced.jpg",
+    "source_type": "figure",
+    "file_name": "ImperasDV_diagram_May_2023-reduced.jpg",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "ImperasDV_diagram_May_2023-reduced",
+    "section_path": [
+      "ImperasDV_diagram_May_2023-reduced"
+    ],
+    "heading_level": 0,
+    "text": "Figure: ImperasDV diagram May 2023 reduced\nPage: 1\nSection: ImperasDV_diagram_May_2023-reduced\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, imperasdv_diagram_may_2023-reduced.jpg\nNearby text: ## RISC-V ProcessorVerificationwithImperasDV",
+    "display_text": "[Generated figure representation]\nFigure ID: e2a24ded7b928694\nDiagram type: generic_figure\nSource image: docs/raw/openhw_cv32e40p/docs/images/ImperasDV_diagram_May_2023-reduced.jpg\n\nFigure: ImperasDV diagram May 2023 reduced\nPage: 1\nSection: ImperasDV_diagram_May_2023-reduced\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, imperasdv_diagram_may_2023-reduced.jpg\nNearby text: ## RISC-V ProcessorVerificationwithImperasDV",
+    "structured_payload": {
+      "figure_id": "e2a24ded7b928694",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/ImperasDV_diagram_May_2023-reduced.jpg",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "imperasdv_diagram_may_2023-reduced.jpg"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 76,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "e2a24ded7b928694",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/ImperasDV_diagram_May_2023-reduced.jpg",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "38575886b33e2eff",
+    "doc_id": "52a7d32d634c6ed0",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/openhw-landscape.png",
+    "source_type": "figure",
+    "file_name": "openhw-landscape.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "openhw-landscape",
+    "section_path": [
+      "openhw-landscape"
+    ],
+    "heading_level": 0,
+    "text": "Figure: openhw landscape\nPage: 1\nSection: openhw-landscape\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, openhw-landscape.png\nNearby text: ## GROUP OPENHW ® PrOVEN PROCESSOR IP",
+    "display_text": "[Generated figure representation]\nFigure ID: e17090d09daa8637\nDiagram type: generic_figure\nSource image: docs/raw/openhw_cv32e40p/docs/images/openhw-landscape.png\n\nFigure: openhw landscape\nPage: 1\nSection: openhw-landscape\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, openhw-landscape.png\nNearby text: ## GROUP OPENHW ® PrOVEN PROCESSOR IP",
+    "structured_payload": {
+      "figure_id": "e17090d09daa8637",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/openhw-landscape.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "openhw-landscape.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 60,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "e17090d09daa8637",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/openhw-landscape.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "44d11bb06c23de32",
+    "doc_id": "2db8395ec2caa473",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/riscv_prefetch_buffer.png",
+    "source_type": "figure",
+    "file_name": "riscv_prefetch_buffer.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "riscv_prefetch_buffer",
+    "section_path": [
+      "riscv_prefetch_buffer"
+    ],
+    "heading_level": 0,
+    "text": "Figure: riscv prefetch buffer\nPage: 1\nSection: riscv_prefetch_buffer\nDiagram type: flowchart\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, riscv_prefetch_buffer.png\nNearby text: ## riscv\\_if\\_stage",
+    "display_text": "[Generated figure representation]\nFigure ID: 3259601e760deab6\nDiagram type: flowchart\nSource image: docs/raw/openhw_cv32e40p/docs/images/riscv_prefetch_buffer.png\n\nFigure: riscv prefetch buffer\nPage: 1\nSection: riscv_prefetch_buffer\nDiagram type: flowchart\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, riscv_prefetch_buffer.png\nNearby text: ## riscv\\_if\\_stage",
+    "structured_payload": {
+      "figure_id": "3259601e760deab6",
+      "diagram_type": "flowchart",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/riscv_prefetch_buffer.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "riscv_prefetch_buffer.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 58,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "3259601e760deab6",
+      "diagram_type": "flowchart",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/riscv_prefetch_buffer.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "94701368685025a3",
+    "doc_id": "287db73135154ec7",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/rtl_freeze_rules.png",
+    "source_type": "figure",
+    "file_name": "rtl_freeze_rules.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "rtl_freeze_rules",
+    "section_path": [
+      "rtl_freeze_rules"
+    ],
+    "heading_level": 0,
+    "text": "Figure: rtl freeze rules\nPage: 1\nSection: rtl_freeze_rules\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, rtl_freeze_rules.png\nNearby text: not-LEC\n\n## CV32E40P\n\nPULP\\_XPULP\n\nPULP\\_CLUSTER\n\nFPU\n\nPULP\\_ZFINX\n\neq. change marchid\n\nmimpid not-LEC eq. change\n\n## CV32E40P",
+    "display_text": "[Generated figure representation]\nFigure ID: 06eb0b7f82b2854e\nDiagram type: generic_figure\nSource image: docs/raw/openhw_cv32e40p/docs/images/rtl_freeze_rules.png\n\nFigure: rtl freeze rules\nPage: 1\nSection: rtl_freeze_rules\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, rtl_freeze_rules.png\nNearby text: not-LEC\n\n## CV32E40P\n\nPULP\\_XPULP\n\nPULP\\_CLUSTER\n\nFPU\n\nPULP\\_ZFINX\n\neq. change marchid\n\nmimpid not-LEC eq. change\n\n## CV32E40P",
+    "structured_payload": {
+      "figure_id": "06eb0b7f82b2854e",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/rtl_freeze_rules.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "rtl_freeze_rules.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 83,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "06eb0b7f82b2854e",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/rtl_freeze_rules.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  },
+  {
+    "chunk_id": "48557a7c4b13fcf7",
+    "doc_id": "5ab68aecbafd138f",
+    "source": "docs/raw/openhw_cv32e40p/docs/images/Slow_Response_Memory_Transaction.png",
+    "source_type": "figure",
+    "file_name": "Slow_Response_Memory_Transaction.png",
+    "doc_type": "figure",
+    "content_type": "figure_text",
+    "component_scope": [
+      "unknown"
+    ],
+    "section_title": "Slow_Response_Memory_Transaction",
+    "section_path": [
+      "Slow_Response_Memory_Transaction"
+    ],
+    "heading_level": 0,
+    "text": "Figure: Slow Response Memory Transaction\nPage: 1\nSection: Slow_Response_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, slow_response_memory_transaction.png\nNearby text: clk\n\ndata addr\n\nAddress\n\n- data wdata\n\nWData\n\ndata\n\n\\_req\n\ndata gnt\n\ndata\\_ rvalid\n\ndata rdata",
+    "display_text": "[Generated figure representation]\nFigure ID: 5c16343370690648\nDiagram type: generic_figure\nSource image: docs/raw/openhw_cv32e40p/docs/images/Slow_Response_Memory_Transaction.png\n\nFigure: Slow Response Memory Transaction\nPage: 1\nSection: Slow_Response_Memory_Transaction\nDiagram type: generic_figure\nComponent scope: unknown\nSource scope: docs, raw, openhw_cv32e40p, docs, images, slow_response_memory_transaction.png\nNearby text: clk\n\ndata addr\n\nAddress\n\n- data wdata\n\nWData\n\ndata\n\n\\_req\n\ndata gnt\n\ndata\\_ rvalid\n\ndata rdata",
+    "structured_payload": {
+      "figure_id": "5c16343370690648",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/Slow_Response_Memory_Transaction.png",
+      "page_number": 1,
+      "origin_kind": "source_image"
+    },
+    "entity_mentions": [],
+    "source_scope": [
+      "docs",
+      "raw",
+      "openhw_cv32e40p",
+      "docs",
+      "images",
+      "slow_response_memory_transaction.png"
+    ],
+    "has_table": false,
+    "authority_level": 1,
+    "version": null,
+    "parent_chunk_id": null,
+    "sibling_chunk_ids": [],
+    "token_count": 87,
+    "metadata": {
+      "modality": "figure",
+      "figure_id": "5c16343370690648",
+      "diagram_type": "generic_figure",
+      "caption": null,
+      "image_path": "docs/raw/openhw_cv32e40p/docs/images/Slow_Response_Memory_Transaction.png",
+      "page_number": 1,
+      "generated_from": "FigureArtifact.summary_text",
+      "evidence_strength": "secondary"
+    }
+  }
+]

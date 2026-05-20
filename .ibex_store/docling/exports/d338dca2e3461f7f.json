@@ -1,0 +1,961 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "dv-flow",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 16524108277651127831,
+    "filename": "dv-flow.png"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/texts/18"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/texts/20"
+      },
+      {
+        "$ref": "#/texts/21"
+      },
+      {
+        "$ref": "#/texts/22"
+      },
+      {
+        "$ref": "#/texts/23"
+      },
+      {
+        "$ref": "#/texts/24"
+      },
+      {
+        "$ref": "#/texts/25"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 20.51411310831706,
+            "t": 374.09615325927734,
+            "r": 105.8341776529948,
+            "b": 351.48076883951825,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "make gen",
+      "text": "make gen"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 39.163307189941406,
+            "t": 325.5673065185547,
+            "r": 93.71219889322917,
+            "b": 310.96153767903644,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 33.56854756673177,
+            "t": 309.07691955566406,
+            "r": 98.37449137369792,
+            "b": 294.9423014322917,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            7,
+            18
+          ]
+        }
+      ],
+      "orig": "Random instruction",
+      "text": "Random instruction"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 35.43346659342448,
+            "t": 292.1153869628906,
+            "r": 96.97580973307292,
+            "b": 278.92307535807294,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "generator",
+      "text": "generator"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 34.501007080078125,
+            "t": 204.9519246419271,
+            "r": 96.5095723470052,
+            "b": 187.9903767903646,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 35.899696350097656,
+            "t": 186.5769246419271,
+            "r": 96.5095723470052,
+            "b": 171.97115071614584,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            9,
+            17
+          ]
+        }
+      ],
+      "orig": "Assembly programs",
+      "text": "Assembly programs"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 157.58568318684897,
+            "t": 258.19230143229163,
+            "r": 314.23891194661456,
+            "b": 237.93268839518228,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "make gcc_compile",
+      "text": "make gcc_compile"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 175.30240885416666,
+            "t": 204.9519246419271,
+            "r": 209.33719889322916,
+            "b": 189.40384928385416,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "GCC",
+      "text": "GCC"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.87298583984375,
+            "t": 205.89422607421875,
+            "r": 308.17791748046875,
+            "b": 187.9903767903646,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 166.9102783203125,
+            "t": 187.51922607421875,
+            "r": 216.796875,
+            "b": 172.9134521484375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            5,
+            12
+          ]
+        }
+      ],
+      "orig": "Test compile",
+      "text": "Test compile"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 272.27821858723956,
+            "t": 189.875,
+            "r": 312.8402099609375,
+            "b": 170.55767822265625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 408.8835856119792,
+            "t": 384.9326922098796,
+            "r": 524.0423177083334,
+            "b": 364.67307535807294,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            7,
+            19
+          ]
+        }
+      ],
+      "orig": "binary make iss_sim",
+      "text": "binary make iss_sim"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 465.29736328125,
+            "t": 323.6826934814453,
+            "r": 492.804931640625,
+            "b": 308.1346130371094,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "ISS",
+      "text": "ISS"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 447.5806477864583,
+            "t": 307.66346232096356,
+            "r": 511.4541422526042,
+            "b": 292.1153869628906,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "simulation",
+      "text": "simulation"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 447.1144205729167,
+            "t": 207.77884928385416,
+            "r": 503.9944661458333,
+            "b": 192.7019246419271,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Ibex core",
+      "text": "Ibex core"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 401.4238688151042,
+            "t": 143.23077392578125,
+            "r": 461.101318359375,
+            "b": 127.21152750651044,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Fetch intf",
+      "text": "Fetch intf"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 497.4672444661458,
+            "t": 143.23077392578125,
+            "r": 550.617431640625,
+            "b": 126.74037679036456,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 411.6809488932292,
+            "t": 124.85577392578125,
+            "r": 449.9117838541667,
+            "b": 110.72115071614581,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            9,
+            14
+          ]
+        }
+      ],
+      "orig": "LSU intf agent",
+      "text": "LSU intf agent"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 504.9269205729167,
+            "t": 124.85577392578125,
+            "r": 544.0902099609375,
+            "b": 110.72115071614581,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "agent",
+      "text": "agent"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 462.5,
+            "t": 89.99037679036456,
+            "r": 497.4672444661458,
+            "b": 72.55767822265625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 459.2363688151042,
+            "t": 71.61537679036456,
+            "r": 500.2646077473958,
+            "b": 57.951924641927064,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            4,
+            9
+          ]
+        }
+      ],
+      "orig": "Mem model",
+      "text": "Mem model"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 392.5655110677083,
+            "t": 24.028849283854186,
+            "r": 570.1990966796875,
+            "b": 5.182698567708314,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 515.6501871744791,
+            "t": 220.97115071614584,
+            "r": 550.617431640625,
+            "b": 207.77884928385416,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            21,
+            27
+          ]
+        }
+      ],
+      "orig": "make compile,rtl_sim tracer",
+      "text": "make compile,rtl_sim tracer"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 603.7676188151041,
+            "t": 324.1538441975911,
+            "r": 630.3427327473959,
+            "b": 307.66346232096356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "ISS",
+      "text": "ISS"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 606.0987955729166,
+            "t": 309.07691955566406,
+            "r": 627.0791422526041,
+            "b": 289.28846232096356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "log",
+      "text": "log"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 604.7001139322916,
+            "t": 225.68268839518228,
+            "r": 634.0725911458334,
+            "b": 207.30769856770834,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 608.429931640625,
+            "t": 193.64422607421875,
+            "r": 628.9440511067709,
+            "b": 173.38460286458334,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            5,
+            8
+          ]
+        }
+      ],
+      "orig": "Ibex log",
+      "text": "Ibex log"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 602.3689371744791,
+            "t": 207.77884928385416,
+            "r": 635.4712727864584,
+            "b": 192.7019246419271,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 656.4516194661459,
+            "t": 381.16346104939777,
+            "r": 827.5579427083334,
+            "b": 360.90384674072266,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            6,
+            23
+          ]
+        }
+      ],
+      "orig": "trace make post_compare",
+      "text": "trace make post_compare"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 683.0266927083334,
+            "t": 323.6826934814453,
+            "r": 720.7913411458334,
+            "b": 307.66346232096356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Trace",
+      "text": "Trace"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 686.290283203125,
+            "t": 307.66346232096356,
+            "r": 718.460205078125,
+            "b": 292.1153869628906,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "CSV",
+      "text": "CSV"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 682.5604654947916,
+            "t": 217.6730753580729,
+            "r": 719.85888671875,
+            "b": 199.76922607421875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Trace",
+      "text": "Trace"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 684.4253743489584,
+            "t": 201.18269856770834,
+            "r": 717.9939778645834,
+            "b": 184.22115071614584,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "CSV",
+      "text": "CSV"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 762.2858072916666,
+            "t": 273.26922607421875,
+            "r": 801.4490559895834,
+            "b": 255.36538696289062,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 754.35986328125,
+            "t": 254.4230753580729,
+            "r": 809.8412272135416,
+            "b": 240.28846232096353,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            6,
+            13
+          ]
+        }
+      ],
+      "orig": "Trace compare",
+      "text": "Trace compare"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 861.1265462239584,
+            "t": 265.7307637532552,
+            "r": 910.546875,
+            "b": 245.94230143229166,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "regr.log",
+      "text": "regr.log"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 925.0,
+        "height": 392.0
+      },
+      "page_no": 1
+    }
+  }
+}
